@@ -27,19 +27,31 @@ AI:    ✓ Loaded stripe-integration skill
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/isabelreinecortes/skills-database.git
+git clone https://github.com/isabelrc2/skills-database.git
 ```
 
-### 2. Copy skills to your agent's directory
+### 2. Automatic Skill Activation in Any AI Coding Web / IDE
+
+This repository includes an [**`AGENTS.md`**](./AGENTS.md) router containing all **237 skills**, their file paths, and their activation descriptions.
+
+- **Tools that auto-read `AGENTS.md`** (Cursor, Windsurf, Codex, Claude Code, Antigravity, etc.): Simply include or clone this repository into your workspace.
+- **Any other Coding Web App / Chat AI** (Claude Web, ChatGPT, Bolt, Lovable, v0, Replit, GitHub Copilot Web, etc.): Point the AI to [`AGENTS.md`](./AGENTS.md) or paste this instruction into your system prompt / project instructions:
+
+```text
+Before starting any task, read AGENTS.md in the skills-database repository to find the 1–3 skills matching the current project and task, then read the corresponding <skill-name>/SKILL.md file(s) and follow their instructions.
+```
+
+### 3. Or copy skills to your local agent's directory
 
 | Agent | Skills directory |
 |-------|-----------------|
 | Claude Code | `.claude/skills/` |
-| Antigravity | `.gemini/skills/` |
+| Antigravity (Global) | `~/.gemini/config/skills/` |
+| Antigravity (Workspace) | `.agents/skills/` |
 | Gemini CLI | `.gemini/skills/` |
-| Custom agents | Wherever your agent reads skills from |
+| Any Web IDE / Agent | Read [`AGENTS.md`](./AGENTS.md) |
 
-### 3. Use a skill
+### 4. Use a skill
 
 ```
 @brainstorming help me design a task management app
@@ -47,7 +59,7 @@ git clone https://github.com/isabelreinecortes/skills-database.git
 @ethical-hacking-methodology run a pentest on my staging server
 ```
 
-> **Tip:** You don't need all 238 skills — just copy the ones relevant to your project.
+> **Tip:** You don't need to load all 237 skills into context at once — [`AGENTS.md`](./AGENTS.md) acts as an index so the AI only loads the specific `SKILL.md` needed for your task.
 
 ---
 
@@ -55,6 +67,7 @@ git clone https://github.com/isabelreinecortes/skills-database.git
 
 ```
 skills-database/
+├── AGENTS.md                 # Universal AI agent router & full 237-skill index
 ├── skill-name/
 │   ├── SKILL.md              # Main instruction file (required)
 │   ├── scripts/              # Helper scripts & utilities (optional)
