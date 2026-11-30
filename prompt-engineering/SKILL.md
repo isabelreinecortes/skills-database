@@ -1,6 +1,6 @@
----
+﻿---
 name: prompt-engineering
-description: Expert guide on prompt engineering patterns, best practices, and optimization techniques. Use when user wants to improve prompts, learn prompting strategies, or debug agent behavior.
+description: "Expert guide on prompt engineering patterns, best practices, and optimization techniques."
 ---
 
 # Prompt Engineering Patterns

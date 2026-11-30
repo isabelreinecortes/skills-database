@@ -1,0 +1,7 @@
+.agents/
+.agent/
+_agents/
+_agent/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,9 +1,6 @@
----
+﻿---
 name: Ethical Hacking Methodology
-description: This skill should be used when the user asks to "learn ethical hacking", "understand penetration testing lifecycle", "perform reconnaissance", "conduct security scanning", "exploit vulnerabilities", or "write penetration test reports". It provides comprehensive ethical hacking methodology and techniques.
-metadata:
-  author: zebbern
-  version: "1.1"
+description: "This skill should be used when the user asks to 'learn ethical hacking', 'understand penetration testing lifecycle', 'perform reconnaissance', 'conduct security scanning'..."
 ---
 
 # Ethical Hacking Methodology

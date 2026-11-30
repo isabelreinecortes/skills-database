@@ -1,8 +1,8 @@
 # 🧠 Skills Database
 
-**The largest open collection of AI agent skills** — 238 specialized instruction modules for Claude, Gemini, Antigravity, and other AI coding assistants.
+**The largest open collection of AI agent skills** — 229 deduplicated, context-optimized instruction modules for Claude, Gemini, Antigravity, Cursor, Windsurf, and other AI coding assistants.
 
-[![Skills](https://img.shields.io/badge/skills-238-blue)](#-full-skill-index)
+[![Skills](https://img.shields.io/badge/skills-229-blue)](./AGENTS.md)
 [![License](https://img.shields.io/badge/license-mixed-green)](#-license)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen)](#-contributing)
 
@@ -28,28 +28,39 @@ AI:    ✓ Loaded stripe-integration skill
 
 ```bash
 git clone https://github.com/isabelrc2/skills-database.git
+cd skills-database
 ```
 
 ### 2. Automatic Skill Activation in Any AI Coding Web / IDE
 
-This repository includes an [**`AGENTS.md`**](./AGENTS.md) router containing all **237 skills**, their file paths, and their activation descriptions.
+This repository includes universal router files ([**`AGENTS.md`**](./AGENTS.md), [**`CLAUDE.md`**](./CLAUDE.md), and [**`.cursorrules`**](./.cursorrules)) indexing all **229 unique skills**, their file paths, and context-optimized activation triggers.
 
-- **Tools that auto-read `AGENTS.md`** (Cursor, Windsurf, Codex, Claude Code, Antigravity, etc.): Simply include or clone this repository into your workspace.
+- **Tools that auto-read `AGENTS.md` / `CLAUDE.md` / `.cursorrules`** (Cursor, Windsurf, Codex, Claude Code, Antigravity, etc.): Simply include or clone this repository into your workspace.
 - **Any other Coding Web App / Chat AI** (Claude Web, ChatGPT, Bolt, Lovable, v0, Replit, GitHub Copilot Web, etc.): Point the AI to [`AGENTS.md`](./AGENTS.md) or paste this instruction into your system prompt / project instructions:
 
 ```text
 Before starting any task, read AGENTS.md in the skills-database repository to find the 1–3 skills matching the current project and task, then read the corresponding <skill-name>/SKILL.md file(s) and follow their instructions.
 ```
 
-### 3. Or copy skills to your local agent's directory
+### 3. Or install globally in one command
 
-| Agent | Skills directory |
-|-------|-----------------|
-| Claude Code | `.claude/skills/` |
+```powershell
+# Windows (PowerShell) — installs to ~/.gemini/config/skills by default (or -Target All)
+.\install.ps1
+```
+
+```bash
+# macOS / Linux / Codespaces — installs to ~/.gemini/config/skills (or pass: claude | gemini | all)
+chmod +x install.sh && ./install.sh
+```
+
+| Agent | Global / Project Skills Directory |
+|-------|-----------------------------------|
 | Antigravity (Global) | `~/.gemini/config/skills/` |
 | Antigravity (Workspace) | `.agents/skills/` |
-| Gemini CLI | `.gemini/skills/` |
-| Any Web IDE / Agent | Read [`AGENTS.md`](./AGENTS.md) |
+| Claude Code | `~/.claude/skills/` or `.claude/skills/` |
+| Gemini CLI | `~/.gemini/skills/` or `.gemini/skills/` |
+| Cursor / Windsurf / Web IDEs | Auto-routed via [`AGENTS.md`](./AGENTS.md) & [`.cursorrules`](./.cursorrules) |
 
 ### 4. Use a skill
 
@@ -59,7 +70,7 @@ Before starting any task, read AGENTS.md in the skills-database repository to fi
 @ethical-hacking-methodology run a pentest on my staging server
 ```
 
-> **Tip:** You don't need to load all 237 skills into context at once — [`AGENTS.md`](./AGENTS.md) acts as an index so the AI only loads the specific `SKILL.md` needed for your task.
+> **Tip:** All 229 `SKILL.md` frontmatter descriptions are context-optimized (`<= 180` characters) so the full skill catalog fits inside your AI agent's system prompt budget without truncation.
 
 ---
 
@@ -67,19 +78,17 @@ Before starting any task, read AGENTS.md in the skills-database repository to fi
 
 ```
 skills-database/
-├── AGENTS.md                 # Universal AI agent router & full 237-skill index
-├── skill-name/
-│   ├── SKILL.md              # Main instruction file (required)
+├── AGENTS.md                 # Universal AI agent router & full 229-skill index
+├── CLAUDE.md                 # Claude Code auto-router entrypoint
+├── .cursorrules              # Cursor / Windsurf auto-router entrypoint
+├── install.ps1               # One-command global installer (Windows PowerShell)
+├── install.sh                # One-command global installer (macOS / Linux / WSL)
+├── <skill-name>/
+│   ├── SKILL.md              # Main instruction file with optimized frontmatter (required)
 │   ├── scripts/              # Helper scripts & utilities (optional)
 │   ├── examples/             # Reference implementations (optional)
 │   ├── resources/            # Templates, data files (optional)
 │   └── references/           # Additional documentation (optional)
-├── Anthropic/                # Official Anthropic skills collection
-│   ├── algorithmic-art/
-│   ├── canvas-design/
-│   ├── doc-coauthoring/
-│   ├── webapp-testing/
-│   └── ...
 └── README.md
 ```
 
@@ -161,7 +170,7 @@ Find vulnerabilities before attackers do.
 | `cloud-penetration-testing` | Cloud infrastructure security testing |
 | `aws-penetration-testing` | AWS-specific penetration testing |
 | `linux-privilege-escalation` | Linux privilege escalation techniques |
-| `windows-privilege-escalation` | Windows privilege escalation methods |
+| `privilege-escalation-methods` | Windows & Linux privilege escalation methods |
 | `wireshark-analysis` | Network traffic analysis with Wireshark |
 | `shodan-reconnaissance` | Internet-wide scanning with Shodan |
 | `scanning-tools` | Security scanning tool reference |
@@ -221,12 +230,14 @@ Create and manipulate documents programmatically.
 
 | Skill | Description |
 |-------|-------------|
-| `docx` / `docx-official` | Create, edit, and analyze Word documents |
-| `xlsx` / `xlsx-official` | Work with Excel spreadsheets |
-| `pptx` / `pptx-official` | Create and modify PowerPoint files |
-| `pdf` / `pdf-official` | PDF manipulation and form filling |
+| `docx` | Create, edit, and analyze Word documents |
+| `xlsx` | Work with Excel spreadsheets |
+| `pptx` | Create and modify PowerPoint files |
+| `pdf` | PDF manipulation and form filling |
 | `doc-coauthoring` | Collaborative document authoring |
 | `documentation-templates` | Documentation template library |
+| `internal-comms` | Internal company communications and status reports |
+| `brand-guidelines` | Brand colors, typography, and visual styling |
 | `copy-editing` | Copy editing and proofreading |
 | `copywriting` | Marketing copywriting |
 

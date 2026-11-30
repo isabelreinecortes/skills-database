@@ -1,9 +1,6 @@
----
+﻿---
 name: Privilege Escalation Methods
-description: This skill should be used when the user asks to "escalate privileges", "get root access", "become administrator", "privesc techniques", "abuse sudo", "exploit SUID binaries", "Kerberoasting", "pass-the-ticket", "token impersonation", or needs guidance on post-exploitation privilege escalation for Linux or Windows systems.
-metadata:
-  author: zebbern
-  version: "1.1"
+description: "This skill should be used when the user asks to 'escalate privileges', 'get root access', 'become administrator', 'privesc techniques', 'abuse sudo', 'exploit SUID binaries'..."
 ---
 
 # Privilege Escalation Methods
