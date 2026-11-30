@@ -1,6 +1,6 @@
 ﻿---
 name: discord-bot-architect
-description: "Specialized skill for building production-ready Discord bots. Covers Discord."
+description: "Specialized skill for building production-ready Discord bots with Discord.js, slash commands, embeds, interactions, and event handling."
 ---
 
 # Discord Bot Architect

@@ -1,6 +1,6 @@
 ﻿---
 name: bullmq-specialist
-description: "BullMQ expert for Redis-backed job queues, background processing, and reliable async execution in Node. Use when: bullmq, bull queue, redis queue, background job, job queue."
+description: "BullMQ expert for Redis-backed job queues, background processing, and reliable async execution in Node.js. Use when building BullMQ or Redis background job queues."
 ---
 
 # BullMQ Specialist

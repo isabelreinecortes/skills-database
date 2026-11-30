@@ -1,6 +1,6 @@
 ﻿---
 name: trigger-dev
-description: "Trigger.dev expert for background jobs, AI workflows, and reliable async execution with excellent developer experience and TypeScript-first design. Use when: trigger."
+description: "Trigger.dev expert for background jobs, AI workflows, and reliable async execution with TypeScript-first design. Use when building Trigger.dev tasks."
 ---
 
 # Trigger.dev Integration

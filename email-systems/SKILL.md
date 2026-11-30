@@ -1,6 +1,6 @@
 ﻿---
 name: email-systems
-description: "LLM integration patterns, RAG architecture, prompt engineering, AI UX, and cost optimization for production AI products."
+description: "Transactional email, marketing automation, inbox deliverability (SPF/DKIM/DMARC), and scalable email infrastructure. Use when building or debugging email systems."
 ---
 
 # Email Systems

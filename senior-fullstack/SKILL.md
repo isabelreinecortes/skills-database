@@ -1,6 +1,6 @@
 ﻿---
 name: senior-fullstack
-description: "Comprehensive fullstack development skill for building complete web applications with React, Next."
+description: "Comprehensive fullstack development skill for building complete web applications with React, Next.js, Node.js, TypeScript, and modern databases."
 ---
 
 # Senior Fullstack

@@ -113,6 +113,10 @@ Build beautiful interfaces and visual content.
 | `scroll-experience` | Scroll-driven animations and interactions |
 | `3d-web-experience` | 3D web experiences and visualizations |
 | `interactive-portfolio` | Build interactive portfolio sites |
+| `claude-d3js-skill` | Custom SVG charts, graphs, network diagrams, and D3.js visualizations |
+| `core-components` | Core component library and design system patterns |
+| `tailwind-patterns` | Tailwind CSS v4 design tokens and modern styling patterns |
+| `web-design-guidelines` | Web interface guidelines, accessibility, and UX audits |
 
 ### 💻 Development & Engineering
 Write better code, faster.
@@ -133,6 +137,27 @@ Write better code, faster.
 | `clean-code` | Clean code principles and refactoring |
 | `software-architecture` | System design and architecture patterns |
 | `architecture` | Software architecture decision records |
+| `senior-architect` | Scalable full-stack and mobile system architecture |
+| `api-patterns` | REST vs GraphQL vs tRPC design, versioning, and pagination |
+| `api-documentation-generator` | Generate developer-friendly API docs from code |
+| `app-builder` | Full-stack application builder orchestrator |
+| `backend-dev-guidelines` | Node.js/Express/TypeScript microservices guidelines |
+| `frontend-dev-guidelines` | React/TypeScript frontend architecture and routing |
+| `react-patterns` | Modern React hooks, composition, and TypeScript patterns |
+| `react-ui-patterns` | React loading states, error handling, and data fetching UI |
+| `database-design` | Schema design, indexing strategy, and ORM selection |
+| `postgres-best-practices` | Postgres performance optimization and best practices |
+| `file-uploads` | S3, Cloudflare R2, presigned URLs, and multipart uploads |
+| `web-performance-optimization` | Core Web Vitals, bundle size, and caching optimization |
+| `environment-setup-guide` | Development environment setup and configuration |
+| `cc-skill-backend-patterns` | Backend architecture, API design, and DB optimization |
+| `cc-skill-frontend-patterns` | React/Next.js state management and UI performance patterns |
+| `cc-skill-coding-standards` | Universal TypeScript, React, and Node.js coding standards |
+| `cc-skill-clickhouse-io` | ClickHouse query optimization and analytical data engineering |
+| `avalonia-layout-zafiro` | Avalonia UI layout with Zafiro shared styles |
+| `avalonia-viewmodels-zafiro` | Avalonia ViewModel & Wizard patterns with ReactiveUI |
+| `avalonia-zafiro-development` | Avalonia UI development conventions using Zafiro |
+| `moodle-external-api-development` | Custom external web service APIs for Moodle LMS |
 
 ### 🧪 Testing & Quality
 Ship with confidence.
@@ -149,6 +174,10 @@ Ship with confidence.
 | `production-code-audit` | Audit production code for issues |
 | `performance-profiling` | Performance profiling and optimization |
 | `lint-and-validate` | Linting and validation pipelines |
+| `test-fixing` | Systematic test failure grouping and fixing |
+| `receiving-code-review` | Handling and verifying code review feedback rigorously |
+| `requesting-code-review` | Pre-merge verification and code review requests |
+| `verification-before-completion` | Pre-completion verification commands and checks |
 
 ### 🔒 Security & Penetration Testing
 Find vulnerabilities before attackers do.
@@ -177,6 +206,15 @@ Find vulnerabilities before attackers do.
 | `smtp-penetration-testing` | SMTP service security testing |
 | `ssh-penetration-testing` | SSH service security testing |
 | `wordpress-penetration-testing` | WordPress security testing |
+| `api-security-best-practices` | API auth, rate limiting, and input validation security |
+| `broken-authentication` | Authentication and session management security testing |
+| `cc-skill-security-review` | Security review for auth, secrets, APIs, and payments |
+| `file-path-traversal` | Directory traversal vulnerability testing |
+| `html-injection-testing` | HTML injection testing and payload analysis |
+| `idor-testing` | Insecure Direct Object Reference (IDOR) and access control testing |
+| `network-101` | HTTP/HTTPS, SNMP, SMB, and network service testing |
+| `sqlmap-database-pentesting` | Automated SQL injection testing with SQLMap |
+| `top-web-vulnerabilities` | Top 100 web application vulnerabilities reference |
 
 ### 🤖 AI & Agents
 Build and orchestrate AI systems.
@@ -205,6 +243,16 @@ Build and orchestrate AI systems.
 | `llm-app-patterns` | LLM application design patterns |
 | `langfuse` | LLM observability with Langfuse |
 | `research-engineer` | AI research engineering |
+| `behavioral-modes` | Adaptive AI operational modes (brainstorm, debug, review, ship) |
+| `blockrun` | External model access (image generation, Grok, GPT, real-time X) |
+| `claude-code-guide` | Master guide for Claude Code configuration and prompting |
+| `context-window-management` | Summarization, trimming, and preventing context rot |
+| `conversation-memory` | Short-term, long-term, and entity-based conversation memory |
+| `loki-mode` | Multi-agent autonomous startup system workflow |
+| `using-superpowers` | Skill discovery and activation protocol for conversations |
+| `cc-skill-continuous-learning` | Continuous learning workflow patterns for AI agents |
+| `cc-skill-project-guidelines-example` | Example project guidelines skill template |
+| `cc-skill-strategic-compact` | Strategic context compaction patterns |
 
 ### 📋 Planning & Workflow
 Plan before you build.
@@ -224,6 +272,8 @@ Plan before you build.
 | `dispatching-parallel-agents` | Fan out tasks to multiple agents |
 | `parallel-agents` | Parallel agent coordination |
 | `subagent-driven-development` | Coordinated multi-agent development |
+| `address-github-comments` | Address GitHub PR review and issue comments via `gh` CLI |
+| `finishing-a-development-branch` | Structured branch integration and completion workflow |
 
 ### 📄 Documents & Office
 Create and manipulate documents programmatically.
@@ -280,6 +330,7 @@ Acquire and convert users.
 | Skill | Description |
 |-------|-------------|
 | `seo-fundamentals` | SEO foundations and best practices |
+| `geo-fundamentals` | Generative Engine Optimization (GEO) for AI search engines |
 | `seo-audit` | Complete SEO audit methodology |
 | `programmatic-seo` | Programmatic SEO at scale |
 | `schema-markup` | Structured data and rich snippets |
@@ -352,6 +403,7 @@ Specialized utilities and helpers.
 | `mobile-design` | Mobile-first design patterns |
 | `notebooklm` | Google NotebookLM integration |
 | `viral-generator-builder` | Build viral content generators |
+| `personal-tool-builder` | Build custom personal CLI tools and utilities |
 
 ---
 

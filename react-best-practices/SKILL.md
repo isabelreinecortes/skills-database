@@ -1,6 +1,6 @@
 ﻿---
 name: vercel-react-best-practices
-description: "This skill should be used when writing, reviewing, or refactoring React/Next."
+description: "React and Next.js performance optimization guidelines from Vercel Engineering. Use when writing, reviewing, or refactoring React/Next.js code."
 ---
 
 # Vercel React Best Practices

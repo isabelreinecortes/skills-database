@@ -1,6 +1,6 @@
 ﻿---
 name: segment-cdp
-description: "Expert patterns for Segment Customer Data Platform including Analytics. Use when: segment, analytics."
+description: "Expert patterns for Segment Customer Data Platform including Analytics.js, event tracking, destinations, and identity resolution. Use when integrating Segment."
 ---
 
 # Segment CDP

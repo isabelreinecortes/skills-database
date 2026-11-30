@@ -1,6 +1,6 @@
 ﻿---
 name: 3d-web-experience
-description: "Expert in building 3D experiences for the web - Three.js, React Three Fiber, Spline, WebGL, and interactive 3D scenes. Use when: 3D website, three."
+description: "Expert in building 3D web experiences with Three.js, React Three Fiber, Spline, and WebGL. Use when building 3D websites, product configurators, or interactive 3D scenes."
 ---
 
 # 3D Web Experience

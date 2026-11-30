@@ -1,6 +1,6 @@
 ﻿---
 name: ai-wrapper-product
-description: "Expert in building products that wrap AI APIs (OpenAI, Anthropic, etc. Use when: AI wrapper, GPT product, AI tool, wrap AI, AI SaaS."
+description: "Expert in building focused SaaS products that wrap AI APIs (OpenAI, Anthropic, etc.) with prompt engineering, cost management, and rate limiting. Use when building AI wrapper tools."
 ---
 
 # AI Wrapper Product
