@@ -1,4 +1,4 @@
-﻿---
+---
 name: software-architecture
 description: "This skill should be used when users want to write code, design architecture, analyze code, in any case that relates to software development."
 ---
@@ -73,3 +73,11 @@ This skill provides guidance for quality focused software development and archit
 - Avoid deep nesting (max 3 levels)
 - Keep functions focused and under 50 lines when possible
 - Keep files focused and under 200 lines of code when possible
+
+## Architectural Review Checklist
+
+| Layer | Responsibility | Forbidden Dependency |
+| :--- | :--- | :--- |
+| **Domain** | Entities, value objects, pure business invariants | Framework, HTTP, ORM, or UI imports |
+| **Application / Use Cases** | Orchestrating domain logic and repository ports | Direct SQL/Prisma queries or HTTP `req`/`res` objects |
+| **Infrastructure / Adapters** | Database repositories, external APIs, HTTP controllers, UI | Core domain rules embedded in controllers or React components |

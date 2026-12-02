@@ -1,6 +1,6 @@
-﻿---
+---
 name: content-creator
-description: "Create SEO-optimized marketing content with consistent brand voice."
+description: "Use when working with create SEO-optimized marketing content with consistent brand voice."
 ---
 
 # Content Creator

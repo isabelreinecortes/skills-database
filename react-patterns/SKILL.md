@@ -1,6 +1,6 @@
 ---
 name: react-patterns
-description: Modern React patterns and principles. Hooks, composition, performance, TypeScript best practices.
+description: "Use when working with modern React patterns and principles. Hooks, composition, performance, TypeScript best practices."
 allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 

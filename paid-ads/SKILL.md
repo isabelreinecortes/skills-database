@@ -1,6 +1,6 @@
-﻿---
+---
 name: paid-ads
-description: "This skill covers campaign strategy, ad creation, audience targeting, and optimization."
+description: "Use when working with campaign strategy, ad creation, audience targeting, and optimization."
 ---
 
 # Paid Ads

@@ -1,6 +1,6 @@
 ---
 name: avalonia-viewmodels-zafiro
-description: Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI.
+description: "Use when working with optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI."
 ---
 
 # Avalonia ViewModels with Zafiro

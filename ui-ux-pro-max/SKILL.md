@@ -1,6 +1,6 @@
-﻿---
+---
 name: ui-ux-pro-max
-description: "UI/UX design intelligence covering 50 styles, 21 palettes, 50 font pairings, 20 charts, and 9 stacks (React, Next.js, Vue, Svelte, SwiftUI, Flutter, etc.)."
+description: "Use when working with uI/UX design intelligence covering 50 styles, 21 palettes, 50 font pairings, 20 charts, and 9 stacks (React, Next.js, Vue, Svelte, SwiftUI, Flutter, etc.)."
 ---
 
 # UI/UX Pro Max - Design Intelligence

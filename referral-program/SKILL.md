@@ -1,6 +1,6 @@
-﻿---
+---
 name: referral-program
-description: "This skill covers program design, incentive structure, and growth optimization."
+description: "Use when working with program design, incentive structure, and growth optimization."
 ---
 
 # Referral & Affiliate Programs

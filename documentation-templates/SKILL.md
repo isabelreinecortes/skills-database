@@ -1,6 +1,6 @@
 ---
 name: documentation-templates
-description: Documentation templates and structure guidelines. README, API docs, code comments, and AI-friendly documentation.
+description: "Use when working with documentation templates and structure guidelines. README, API docs, code comments, and AI-friendly documentation."
 allowed-tools: Read, Glob, Grep
 ---
 
@@ -192,3 +192,9 @@ For RAG indexing:
 ---
 
 > **Remember:** Templates are starting points. Adapt to your project's needs.
+
+## Documentation Verification Checklist
+
+- [ ] Quick-start commands are copy-paste runnable from a clean clone
+- [ ] Every required environment variable, port, and prerequisite version is listed
+- [ ] Internal relative links resolve without dead paths

@@ -1,6 +1,6 @@
-﻿---
+---
 name: azure-functions
-description: "Expert patterns for Azure Functions development including isolated worker model, Durable Functions orchestration, cold start optimization, and production patterns."
+description: "Use for expert patterns for Azure Functions development including isolated worker model, Durable Functions orchestration, cold start optimization, and production patterns."
 ---
 
 # Azure Functions
@@ -23,19 +23,24 @@ Decorator-based approach for Python functions
 
 ### ❌ Blocking Async Calls
 
+**Why bad**: Calling `.Result` or `.Wait()` starves the thread pool and causes host deadlocks under load.
+**Instead**: Use `async`/`await` end-to-end across all triggers and I/O calls.
+
 ### ❌ New HttpClient Per Request
 
+**Why bad**: Instantiating `new HttpClient()` inside a function exhausts outbound SNAT ports.
+**Instead**: Inject a singleton/pooled client via `IHttpClientFactory` or module-scope reuse.
+
 ### ❌ In-Process Model for New Projects
+
+**Why bad**: The legacy .NET in-process model is deprecated and couples function runtime to host assemblies.
+**Instead**: Use the .NET Isolated Worker model, Node.js v4 model, or Python v2 decorator model.
 
 ## ⚠️ Sharp Edges
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Issue | high | ## Use async pattern with Durable Functions |
-| Issue | high | ## Use IHttpClientFactory (Recommended) |
-| Issue | high | ## Always use async/await |
-| Issue | medium | ## Configure maximum timeout (Consumption) |
-| Issue | high | ## Use isolated worker for new projects |
-| Issue | medium | ## Configure Application Insights properly |
-| Issue | medium | ## Check extension bundle (most common) |
-| Issue | medium | ## Add warmup trigger to initialize your code |
+| Consumption plan 5–10 min HTTP timeout | high | Offload long-running workflows to Durable Functions async HTTP 202 polling |
+| Outbound SNAT port exhaustion | high | Register HTTP/SDK clients via `IHttpClientFactory` / module-level singletons |
+| Cold starts on latency-sensitive APIs | medium | Use Flex Consumption / Premium plan with warmup triggers and minimal package size |
+| Missing distributed traces in production | medium | Enable Application Insights sampling and propagate correlation headers |

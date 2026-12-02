@@ -1,6 +1,6 @@
-﻿---
-name: Red Team Tools and Methodology
-description: "This skill should be used when the user asks to 'follow red team methodology', 'perform bug bounty hunting', 'automate reconnaissance', 'hunt for XSS vulnerabilities'..."
+---
+name: red-team-tools
+description: "Use when selecting and running offensive security and bug bounty reconnaissance, subdomain enumeration, fuzzing, and exploitation toolchains."
 ---
 
 # Red Team Tools and Methodology

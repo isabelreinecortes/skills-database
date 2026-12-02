@@ -1,4 +1,4 @@
-﻿---
+---
 name: paywall-upgrade-cro
 description: "When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates."
 ---

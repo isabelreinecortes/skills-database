@@ -1,6 +1,6 @@
-﻿---
+---
 name: file-uploads
-description: "Expert at handling file uploads and cloud storage. Covers S3, Cloudflare R2, presigned URLs, multipart uploads, and image optimization."
+description: "Use when working with expert at handling file uploads and cloud storage. Covers S3, Cloudflare R2, presigned URLs, multipart uploads, and image optimization."
 ---
 
 # File Uploads & Storage

@@ -1,6 +1,6 @@
-﻿---
+---
 name: finishing-a-development-branch
-description: "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting structured options..."
+description: "Use when implementation is complete and tests pass, to guide branch integration via structured merge, pull request, keep-branch, or cleanup options."
 ---
 
 # Finishing a Development Branch

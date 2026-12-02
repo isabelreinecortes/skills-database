@@ -1,6 +1,6 @@
-﻿---
+---
 name: internal-comms
-description: "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use."
+description: "Use when working with a set of resources to help me write all kinds of internal communications, using the formats that my company likes to use."
 ---
 
 ## When to use this skill
@@ -29,3 +29,8 @@ If the communication type doesn't match any existing guideline, ask for clarific
 
 ## Keywords
 3P updates, company newsletter, company comms, weekly update, faqs, common questions, updates, internal comms
+
+## Pre-Send Verification Checklist
+
+- [ ] Lead with the TL;DR decision, status (`Green`/`Yellow`/`Red`), or ask in the first 2 sentences
+- [ ] Verify all metrics, dates, owners, and links against source artifacts before publishing

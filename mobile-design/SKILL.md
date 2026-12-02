@@ -1,4 +1,4 @@
-﻿---
+---
 name: mobile-design
 description: "Mobile-first design thinking and decision-making for iOS and Android apps. Use when building React Native, Flutter, or native mobile apps."
 ---

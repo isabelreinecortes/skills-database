@@ -1,4 +1,4 @@
-﻿---
+---
 name: browser-extension-builder
 description: "Expert in building browser extensions that solve real problems - Chrome, Firefox, and cross-browser extensions."
 ---

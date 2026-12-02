@@ -1,4 +1,4 @@
-﻿---
+---
 name: programmatic-seo
 description: "When the user wants to create SEO-driven pages at scale using templates and data."
 ---

@@ -1,4 +1,4 @@
-﻿---
+---
 name: langgraph
 description: "Expert in LangGraph - the production-grade framework for building stateful, multi-actor AI applications."
 ---

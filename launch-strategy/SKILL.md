@@ -1,6 +1,6 @@
-﻿---
+---
 name: launch-strategy
-description: "This skill covers phased launches, channel strategy, and ongoing launch momentum."
+description: "Use when working with phased launches, channel strategy, and ongoing launch momentum."
 ---
 
 # Launch Strategy

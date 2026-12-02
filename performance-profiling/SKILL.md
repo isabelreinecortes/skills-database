@@ -1,6 +1,6 @@
 ---
 name: performance-profiling
-description: Performance profiling principles. Measurement, analysis, and optimization techniques.
+description: "Use when working with performance profiling principles. Measurement, analysis, and optimization techniques."
 allowed-tools: Read, Glob, Grep, Bash
 ---
 

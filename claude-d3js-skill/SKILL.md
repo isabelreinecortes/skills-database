@@ -1,6 +1,6 @@
-﻿---
-name: d3-viz
-description: "This skill should be used when creating custom charts, graphs, network diagrams, geographic visualisations, or any complex SVG-based data visualisation that requires..."
+---
+name: claude-d3js-skill
+description: "Use when building custom interactive charts, network graphs, force layouts, geographic maps, or complex data visualizations in SVG/Canvas with D3.js."
 ---
 
 # D3.js Visualisation

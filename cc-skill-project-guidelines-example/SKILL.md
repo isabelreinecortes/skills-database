@@ -1,8 +1,6 @@
 ---
 name: cc-skill-project-guidelines-example
-description: Project Guidelines Skill (Example)
-author: affaan-m
-version: "1.0"
+description: "Use when creating a project-specific architecture, coding standards, testing, and deployment guidelines skill for a full-stack application (Next.js, FastAPI, Supabase, Cloud Run)."
 ---
 
 # Project Guidelines Skill (Example)

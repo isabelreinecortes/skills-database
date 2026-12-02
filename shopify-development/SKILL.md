@@ -1,6 +1,6 @@
-﻿---
+---
 name: shopify-development
-description: "Build Shopify apps, extensions, themes using GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid."
+description: "Use when working with build Shopify apps, extensions, themes using GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid."
 ---
 
 # Shopify Development Skill

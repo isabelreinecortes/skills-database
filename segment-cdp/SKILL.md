@@ -1,4 +1,4 @@
-﻿---
+---
 name: segment-cdp
 description: "Expert patterns for Segment Customer Data Platform including Analytics.js, event tracking, destinations, and identity resolution. Use when integrating Segment."
 ---
@@ -31,19 +31,23 @@ Connect to Protocols for enforcement.
 
 ### ❌ Dynamic Event Names
 
+**Why bad**: Events like `Clicked Button ${id}` create thousands of distinct event schemas that break downstream warehouses and funnels.
+**Instead**: Use static `Object Action` names (`Button Clicked`) and pass variable details in `properties`.
+
 ### ❌ Tracking Properties as Events
 
+**Why bad**: Creating separate events (`Order Completed USD`, `Order Completed EUR`) fragments analytics cohorts.
+**Instead**: Emit one canonical event (`Order Completed`) with typed properties (`currency: 'USD'`, `revenue: 49.00`).
+
 ### ❌ Missing Identify Before Track
+
+**Why bad**: Firing server-side `track` calls without `userId` or `anonymousId` creates orphaned events that never stitch to user profiles.
+**Instead**: Call `analytics.identify()` on login/signup and always include `userId` or `anonymousId`.
 
 ## ⚠️ Sharp Edges
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Issue | medium | See docs |
-| Issue | high | See docs |
-| Issue | medium | See docs |
-| Issue | high | See docs |
-| Issue | low | See docs |
-| Issue | medium | See docs |
-| Issue | medium | See docs |
-| Issue | high | See docs |
+| PII leaked into analytics properties | critical | Redact secrets/tokens and enforce schema rules via Segment Protocols |
+| Lost events on serverless function exit | high | Call `await analytics.closeAndFlush()` before returning from Lambda/Edge handlers |
+| Fragmented anonymous and authenticated profiles | high | Persist `anonymousId` across signup and call `identify(userId)` immediately upon authentication |

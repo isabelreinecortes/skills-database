@@ -1,6 +1,6 @@
-﻿---
+---
 name: planning-with-files
-description: "Implements Manus-style file-based planning (task_plan.md) for complex multi-step tasks, research projects, or tasks requiring >5 tool calls."
+description: "Use when tackling complex multi-step tasks, deep research, or projects requiring 5+ tool calls using persistent Manus-style markdown plan and progress files."
 ---
 
 # Planning with Files

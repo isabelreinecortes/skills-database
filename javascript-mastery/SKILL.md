@@ -1,4 +1,4 @@
-﻿---
+---
 name: javascript-mastery
 description: "Comprehensive JavaScript reference covering 33+ essential concepts every developer should know."
 ---

@@ -1,7 +1,6 @@
 ---
 name: agent-memory-mcp
-author: Amit Rathiesh
-description: A hybrid memory system that provides persistent, searchable knowledge management for AI agents (Architecture, Patterns, Decisions).
+description: "Use when working with a hybrid memory system that provides persistent, searchable knowledge management for AI agents (Architecture, Patterns, Decisions)."
 ---
 
 # Agent Memory Skill
@@ -80,3 +79,8 @@ npm run start-dashboard <absolute_path_to_target_workspace>
 ```
 
 Access at: `http://localhost:3333`
+
+## Verification & Guardrails
+
+- **Deduplicate before storing**: Search existing memory entries first to avoid contradictory duplicate architectural records.
+- **Never store secrets**: Strip API keys, tokens, and credentials before persisting decisions or patterns to MCP memory.

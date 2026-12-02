@@ -1,6 +1,6 @@
-﻿---
+---
 name: ai-product
-description: "LLM integration patterns, RAG architecture, prompt engineering, AI UX, and cost optimization for production AI products."
+description: "Use when working with lLM integration patterns, RAG architecture, prompt engineering, AI UX, and cost optimization for production AI products."
 ---
 
 # AI Product Development
@@ -43,11 +43,9 @@ Version prompts in code and test with regression suite
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Trusting LLM output without validation | critical | # Always validate output: |
-| User input directly in prompts without sanitization | critical | # Defense layers: |
-| Stuffing too much into context window | high | # Calculate tokens before sending: |
-| Waiting for complete response before showing anything | high | # Stream responses: |
-| Not monitoring LLM API costs | high | # Track per-request: |
-| App breaks when LLM API fails | high | # Defense in depth: |
-| Not validating facts from LLM responses | critical | # For factual claims: |
-| Making LLM calls in synchronous request handlers | high | # Async patterns: |
+| Trusting LLM output without validation | critical | Validate all structured outputs with Zod/Pydantic before executing side effects |
+| User input directly in prompts without sanitization | critical | Delimit untrusted input clearly and enforce authorization in backend code, never prompts |
+| Stuffing too much into context window | high | Count tokens pre-flight and retrieve only top-ranked chunks |
+| Waiting for complete response before showing anything | high | Stream tokens/UI states progressively via SSE or React Suspense |
+| Not monitoring LLM API costs | high | Log input/output/cached tokens per tenant and enforce per-user rate/spend caps |
+| App breaks when LLM API fails | high | Configure retries with jitter, provider fallbacks, and graceful degraded UI |

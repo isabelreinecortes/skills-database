@@ -1,6 +1,6 @@
 ---
 name: avalonia-layout-zafiro
-description: Guidelines for modern Avalonia UI layout using Zafiro.Avalonia, emphasizing shared styles, generic components, and avoiding XAML redundancy.
+description: "Use when working with guidelines for modern Avalonia UI layout using Zafiro.Avalonia, emphasizing shared styles, generic components, and avoiding XAML redundancy."
 allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 

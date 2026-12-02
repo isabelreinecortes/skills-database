@@ -1,6 +1,6 @@
-﻿---
+---
 name: bun-development
-description: "Modern JavaScript/TypeScript development with Bun runtime. Covers package management, bundling, testing, and migration from Node.js."
+description: "Use when working with modern JavaScript/TypeScript development with Bun runtime. Covers package management, bundling, testing, and migration from Node.js."
 ---
 
 # ⚡ Bun Development

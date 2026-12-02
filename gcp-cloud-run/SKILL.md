@@ -1,4 +1,4 @@
-﻿---
+---
 name: gcp-cloud-run
 description: "Specialized skill for building production-ready serverless applications on GCP."
 ---
@@ -13,7 +13,6 @@ Containerized web service on Cloud Run
 
 **When to use**: ['Web applications and APIs', 'Need any runtime or library', 'Complex services with multiple endpoints', 'Stateless containerized workloads']
 
-```javascript
 ```dockerfile
 # Dockerfile - Multi-stage build for smaller image
 FROM node:20-slim AS builder
@@ -113,7 +112,6 @@ Event-driven functions (formerly Cloud Functions)
 **When to use**: ['Simple event handlers', 'Pub/Sub message processing', 'Cloud Storage triggers', 'HTTP webhooks']
 
 ```javascript
-```javascript
 // HTTP Function
 // index.js
 const functions = require('@google-cloud/functions-framework');
@@ -183,7 +181,6 @@ gcloud functions deploy process-uploads \
   --trigger-event-filters="bucket=my-bucket" \
   --region us-central1
 ```
-```
 
 ### Cold Start Optimization Pattern
 
@@ -191,8 +188,7 @@ Minimize cold start latency for Cloud Run
 
 **When to use**: ['Latency-sensitive applications', 'User-facing APIs', 'High-traffic services']
 
-```javascript
-## 1. Enable Startup CPU Boost
+#### 1. Enable Startup CPU Boost
 
 ```bash
 gcloud run deploy my-service \
@@ -254,7 +250,6 @@ gcloud run deploy my-service \
   --memory 1Gi \
   --cpu 2 \
   --region us-central1
-```
 ```
 
 ## Anti-Patterns

@@ -1,6 +1,6 @@
-﻿---
+---
 name: git-pushing
-description: "Stage, commit, and push git changes with conventional commit messages."
+description: "Use when working with stage, commit, and push git changes with conventional commit messages."
 ---
 
 # Git Push Workflow
@@ -31,3 +31,8 @@ bash skills/git-pushing/scripts/smart_commit.sh "feat: add feature"
 ```
 
 Script handles: staging, conventional commit message, Claude footer, push with -u flag.
+
+## Safety Guardrails
+
+- **Never commit secrets**: Check `git status` and `git diff --staged` for `.env` files, keys, or credentials before committing.
+- **Never force-push shared branches** (`main`/`master`) unless explicitly requested by the user.

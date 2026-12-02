@@ -1,6 +1,6 @@
-﻿---
-name: Security Scanning Tools
-description: "This skill should be used when the user asks to 'perform vulnerability scanning', 'scan networks for open ports', 'assess web application security', 'scan wireless networks'..."
+---
+name: scanning-tools
+description: "Use when running network, port, or web application vulnerability scans with Nmap, Masscan, Nikto, Nuclei, WPScan, and Gobuster."
 ---
 
 # Security Scanning Tools

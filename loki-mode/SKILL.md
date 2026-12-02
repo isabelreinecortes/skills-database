@@ -1,4 +1,4 @@
-﻿---
+---
 name: loki-mode
 description: "Multi-agent autonomous startup system for Claude Code. Triggers on 'Loki Mode'."
 ---
@@ -715,6 +715,10 @@ Detailed documentation is split into reference files for progressive loading:
 | `references/claude-best-practices.md` | Boris Cherny patterns, thinking mode, ledgers |
 | `references/deployment.md` | Cloud deployment instructions per provider |
 | `references/business-ops.md` | Business operation workflows |
+| `autonomy/` | Autonomous runner (`autonomy/run.sh`), safety rules (`autonomy/CONSTITUTION.md`), and dashboard |
+| `scripts/` & `integrations/` | Helper automation scripts and external platform integrations |
+| `examples/`, `docs/`, & `tests/` | Sample PRDs, extended architecture docs, and verification test suites |
+| `benchmarks/` | HumanEval and SWE-bench Lite evaluation datasets and benchmark results |
 
 ---
 

@@ -1,6 +1,6 @@
-﻿---
+---
 name: twilio-communications
-description: "Build communication features with Twilio: SMS messaging, voice calls, WhatsApp Business API, and user verification (2FA)."
+description: "Use when working with build communication features with Twilio: SMS messaging, voice calls, WhatsApp Business API, and user verification (2FA)."
 ---
 
 # Twilio Communications
@@ -278,17 +278,16 @@ def menu_selection():
 
     elif digit == "3":
         # Voicemail
-        response.say("Please leave a message after 
+        response.say("Please leave a message after the beep.")
+        response.record(max_length=120, transcribe=True)
+    return str(response)
 ```
 
 ## ⚠️ Sharp Edges
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Issue | high | ## Track opt-out status in your database |
-| Issue | medium | ## Implement retry logic for transient failures |
-| Issue | high | ## Register for A2P 10DLC (US requirement) |
-| Issue | critical | ## ALWAYS validate the signature |
-| Issue | high | ## Track session windows per user |
-| Issue | critical | ## Never hardcode credentials |
-| Issue | medium | ## Implement application-level rate limiting too |
+| Unverified Twilio webhook requests | critical | Validate `X-Twilio-Signature` on every incoming SMS/Voice webhook using `twilio.validateRequest` |
+| US SMS blocked by carrier filtering | high | Complete A2P 10DLC Brand & Campaign registration before sending US application-to-person SMS |
+| Ignoring `STOP`/`UNSUBSCRIBE` compliance | high | Persist opt-out webhooks in your DB and never message opted-out recipients |
+| WhatsApp outbound rejected outside 24h window | high | Use pre-approved WhatsApp Message Templates whenever > 24 hours have passed since user's last reply |

@@ -1,6 +1,6 @@
 ---
 name: writing-plans
-description: Use when you have a spec or requirements for a multi-step task, before touching code
+description: "Use when you have a spec or requirements for a multi-step task, before touching code"
 ---
 
 # Writing Plans
@@ -114,3 +114,8 @@ After saving the plan, offer execution choice:
 **If Parallel Session chosen:**
 - Guide them to open new session in worktree
 - **REQUIRED SUB-SKILL:** New session uses superpowers:executing-plans
+
+## Plan Quality Guardrails
+
+- **Never write vague steps** like 'implement auth'; specify exact file paths, test cases, and verification commands for each task.
+- **Verify task independence**: Ensure every step leaves the build/tests green at a clean commit checkpoint.

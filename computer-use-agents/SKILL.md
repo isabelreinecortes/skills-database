@@ -1,6 +1,6 @@
-﻿---
+---
 name: computer-use-agents
-description: "Build AI agents that interact with computers like humans do - viewing screens, moving cursors, clicking buttons, and typing text."
+description: "Use when working with build AI agents that interact with computers like humans do - viewing screens, moving cursors, clicking buttons, and typing text."
 ---
 
 # Computer Use Agents
@@ -298,17 +298,15 @@ class AnthropicComputerUse:
             subprocess.run(["scrot", "/tmp/screenshot.png"])
 
             with open("/tmp/screenshot.png", "rb") as f:
-            
+                return {"type": "image", "data": f.read()}
+        return {"status": "ok"}
 ```
 
 ## ⚠️ Sharp Edges
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Issue | critical | ## Defense in depth - no single solution works |
-| Issue | medium | ## Add human-like variance to actions |
-| Issue | high | ## Use keyboard alternatives when possible |
-| Issue | medium | ## Accept the tradeoff |
-| Issue | high | ## Implement context management |
-| Issue | high | ## Monitor and limit costs |
-| Issue | critical | ## ALWAYS use sandboxing |
+| Running GUI/bash agents directly on host OS | critical | Always isolate computer-use agents inside ephemeral Docker/VM sandboxes |
+| Prompt injection via untrusted screen/web content | critical | Gate sensitive actions, restrict network egress, and never expose host credentials |
+| Coordinate drift across display resolutions | high | Lock virtual display resolution (e.g. `1024x768`) and scale coordinates deterministically |
+| Screenshot history exhausting context window | high | Retain only the latest `N` screenshots in message history while summarizing prior actions |

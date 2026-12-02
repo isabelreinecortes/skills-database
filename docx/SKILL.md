@@ -1,4 +1,4 @@
-﻿---
+---
 name: docx
 description: "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction."
 ---

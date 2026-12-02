@@ -1,6 +1,6 @@
-﻿---
+---
 name: test-fixing
-description: "Run tests and systematically fix all failing tests using smart error grouping."
+description: "Use when working with run tests and systematically fix all failing tests using smart error grouping."
 ---
 
 # Test Fixing

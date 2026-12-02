@@ -1,6 +1,6 @@
 ---
 name: database-design
-description: Database design principles and decision-making. Schema design, indexing strategy, ORM selection, serverless databases.
+description: "Use when working with database design principles and decision-making. Schema design, indexing strategy, ORM selection, serverless databases."
 allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
@@ -20,6 +20,7 @@ allowed-tools: Read, Write, Edit, Glob, Grep
 | `indexing.md` | Index types, composite indexes | Performance tuning |
 | `optimization.md` | N+1, EXPLAIN ANALYZE | Query optimization |
 | `migrations.md` | Safe migrations, serverless DBs | Schema changes |
+| `scripts/schema_validator.py` | Automated schema & naming linter | Validating Prisma/SQL schemas |
 
 ---
 

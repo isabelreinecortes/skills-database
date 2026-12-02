@@ -1,6 +1,6 @@
-﻿---
-name: AWS Penetration Testing
-description: "This skill should be used when the user asks to 'pentest AWS', 'test AWS security', 'enumerate IAM', 'exploit cloud infrastructure', 'AWS privilege escalation', 'S3 bucket..."
+---
+name: aws-penetration-testing
+description: "Use when pentesting AWS environments: IAM enumeration, privilege escalation, S3/Lambda/EC2 misconfigurations, metadata SSRF, and Pacu/CloudTrail analysis."
 ---
 
 # AWS Penetration Testing

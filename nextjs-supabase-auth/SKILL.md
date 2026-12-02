@@ -1,7 +1,6 @@
 ---
 name: nextjs-supabase-auth
 description: "Expert integration of Supabase Auth with Next.js App Router Use when: supabase auth next, authentication next.js, login supabase, auth middleware, protected route."
-source: vibeship-spawner-skills (Apache 2.0)
 ---
 
 # Next.js + Supabase Auth
@@ -47,9 +46,18 @@ Handle OAuth callback and exchange code for session
 
 ### ❌ getSession in Server Components
 
+**Why bad**: `supabase.auth.getSession()` reads unverified cookie data without revalidating the JWT with Supabase Auth.
+**Instead**: Always call `await supabase.auth.getUser()` on the server and in middleware for authorization checks.
+
 ### ❌ Auth State in Client Without Listener
 
+**Why bad**: Reading auth state once on mount misses token refreshes, sign-outs, and cross-tab changes.
+**Instead**: Subscribe to `supabase.auth.onAuthStateChange` in client providers and clean up on unmount.
+
 ### ❌ Storing Tokens Manually
+
+**Why bad**: Copying access/refresh tokens into `localStorage` breaks SSR and exposes sessions to XSS.
+**Instead**: Let `@supabase/ssr` manage HTTP-only/chunked cookies across middleware, Server Components, and Route Handlers.
 
 ## Related Skills
 

@@ -1,6 +1,6 @@
-﻿---
-name: API Fuzzing for Bug Bounty
-description: "This skill should be used when the user asks to 'test API security', 'fuzz APIs', 'find IDOR vulnerabilities', 'test REST API', 'test GraphQL', 'API penetration testing', 'bug..."
+---
+name: api-fuzzing-bug-bounty
+description: "Use when fuzzing REST or GraphQL APIs, hunting IDOR/BOLA flaws, testing rate limits, or performing API penetration testing and bug bounty reconnaissance."
 ---
 
 # API Fuzzing for Bug Bounty

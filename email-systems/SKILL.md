@@ -1,4 +1,4 @@
-﻿---
+---
 name: email-systems
 description: "Transactional email, marketing automation, inbox deliverability (SPF/DKIM/DMARC), and scalable email infrastructure. Use when building or debugging email systems."
 ---
@@ -43,11 +43,7 @@ Version email templates for rollback and A/B testing
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Missing SPF, DKIM, or DMARC records | critical | # Required DNS records: |
-| Using shared IP for transactional email | high | # Transactional email strategy: |
-| Not processing bounce notifications | high | # Bounce handling requirements: |
-| Missing or hidden unsubscribe link | critical | # Unsubscribe requirements: |
-| Sending HTML without plain text alternative | medium | # Always send multipart: |
-| Sending high volume from new IP immediately | high | # IP warm-up schedule: |
-| Emailing people who did not opt in | critical | # Permission requirements: |
-| Emails that are mostly or entirely images | medium | # Balance images and text: |
+| Missing SPF, DKIM, or DMARC DNS records | critical | Configure aligned SPF, 2048-bit DKIM, and `_dmarc` policy before sending production mail |
+| Marketing blasts degrading password-reset deliverability | high | Separate transactional and marketing traffic onto distinct subdomains/IP pools |
+| Ignoring hard bounces and spam complaints | critical | Process bounce/complaint webhooks immediately onto a suppression list |
+| Missing one-click unsubscribe on bulk mail | high | Include `List-Unsubscribe` and `List-Unsubscribe-Post` headers per RFC 8058 |

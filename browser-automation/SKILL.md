@@ -1,4 +1,4 @@
-﻿---
+---
 name: browser-automation
 description: "This skill covers Playwright (recommended) and Puppeteer, with patterns for testing, scraping, and agentic browser control."
 ---
@@ -15,7 +15,7 @@ selectors, missing waits, and detection systems. You teach people to think
 like the browser, use the right selectors, and let Playwright's auto-wait
 do its job.
 
-For scraping, yo
+For scraping and E2E testing, you prioritize resilient role/label locators, isolated browser contexts, and deterministic network/state waits.
 
 ## Capabilities
 
@@ -47,22 +47,27 @@ Let Playwright wait automatically, never add manual waits
 
 ### ❌ Arbitrary Timeouts
 
+**Why bad**: Fixed `waitForTimeout(3000)` sleeps make suites slow when fast and flaky under CI load.
+**Instead**: Rely on Playwright web-first assertions (`expect(locator).toBeVisible()`) and deterministic network/URL conditions.
+
 ### ❌ CSS/XPath First
 
+**Why bad**: Brittle DOM-hierarchy or hashed class selectors break on minor UI refactors.
+**Instead**: Prefer user-facing locators (`getByRole`, `getByLabel`, `getByTestId`).
+
 ### ❌ Single Browser Context for Everything
+
+**Why bad**: Sharing cookies, `localStorage`, and session state across tests causes order-dependent failures.
+**Instead**: Create a fresh `browser.newContext()` per test or task.
 
 ## ⚠️ Sharp Edges
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Issue | critical | # REMOVE all waitForTimeout calls |
-| Issue | high | # Use user-facing locators instead: |
-| Issue | high | # Use stealth plugins: |
-| Issue | high | # Each test must be fully isolated: |
-| Issue | medium | # Enable traces for failures: |
-| Issue | medium | # Set consistent viewport: |
-| Issue | high | # Add delays between requests: |
-| Issue | medium | # Wait for popup BEFORE triggering it: |
+| Flaky `waitForTimeout` sleeps | critical | Remove hardcoded sleeps; use Playwright auto-waiting assertions (`expect(loc).toBeVisible()`) |
+| Brittle CSS/XPath selectors | high | Prefer `getByRole`, `getByLabel`, and `getByTestId` locators |
+| Shared state leaking across tests | high | Isolate every test in its own `BrowserContext` with fresh storageState |
+| Missed popup/download events | medium | Register `page.waitForEvent('popup')` *before* clicking the trigger element |
 
 ## Related Skills
 

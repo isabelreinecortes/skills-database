@@ -1,4 +1,4 @@
-﻿---
+---
 name: copy-editing
 description: "When the user wants to edit, review, or improve existing marketing copy."
 ---

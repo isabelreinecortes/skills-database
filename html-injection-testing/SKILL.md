@@ -1,6 +1,6 @@
-﻿---
-name: HTML Injection Testing
-description: "This skill should be used when the user asks to 'test for HTML injection', 'inject HTML into web pages', 'perform HTML injection attacks', 'deface web applications', or 'test..."
+---
+name: html-injection-testing
+description: "Use when testing web applications for reflected or stored HTML injection, DOM markup manipulation, relative-path hijacking, and content spoofing."
 ---
 
 # HTML Injection Testing

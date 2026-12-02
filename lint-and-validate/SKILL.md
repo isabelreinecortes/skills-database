@@ -1,6 +1,6 @@
-﻿---
+---
 name: lint-and-validate
-description: "Automatic quality control, linting, and static analysis procedures."
+description: "Use when working with automatic quality control, linting, and static analysis procedures."
 ---
 
 # Lint and Validate Skill

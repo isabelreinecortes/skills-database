@@ -1,4 +1,4 @@
-﻿---
+---
 name: trigger-dev
 description: "Trigger.dev expert for background jobs, AI workflows, and reliable async execution with TypeScript-first design. Use when building Trigger.dev tasks."
 ---
@@ -44,22 +44,27 @@ Tasks that run on a schedule
 
 ### ❌ Giant Monolithic Tasks
 
+**Why bad**: Packing unrelated steps into one giant task makes failures expensive to retry and hits memory/duration limits.
+**Instead**: Split workflows into composable child tasks invoked with `tasks.triggerAndWait()` and idempotency keys.
+
 ### ❌ Ignoring Built-in Integrations
 
+**Why bad**: Hand-rolling polling loops with `setTimeout` bills active compute time while waiting.
+**Instead**: Use `wait.for()`, `wait.until()`, and Checkpoint-aware SDK patterns that pause compute billing while waiting.
+
 ### ❌ No Logging
+
+**Why bad**: Relying on `console.log` loses structured trace context in multi-attempt cloud runs.
+**Instead**: Use `logger.info()` / `logger.error()` from `@trigger.dev/sdk/v3` so logs attach to the run timeline.
 
 ## ⚠️ Sharp Edges
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Task timeout kills execution without clear error | critical | # Configure explicit timeouts: |
-| Non-serializable payload causes silent task failure | critical | # Always use plain objects: |
-| Environment variables not synced to Trigger.dev cloud | critical | # Sync env vars to Trigger.dev: |
-| SDK version mismatch between CLI and package | high | # Always update together: |
-| Task retries cause duplicate side effects | high | # Use idempotency keys: |
-| High concurrency overwhelms downstream services | high | # Set queue concurrency limits: |
-| trigger.config.ts not at project root | high | # Config must be at package root: |
-| wait.for in loops causes memory issues | medium | # Batch instead of individual waits: |
+| Duplicate side effects on task retry | high | Pass `idempotencyKey` when triggering tasks and make external mutations idempotent |
+| Non-serializable class/Date/BigInt payloads | critical | Send plain JSON-serializable objects (ISO strings, primitive IDs) in task payloads |
+| Missing env vars in Trigger.dev cloud | critical | Sync required production secrets via Trigger.dev dashboard or CLI deploy hooks |
+| Unbounded parallel runs overwhelming DB/APIs | high | Attach a `queue: { concurrencyLimit: N }` configuration to rate-sensitive tasks |
 
 ## Related Skills
 

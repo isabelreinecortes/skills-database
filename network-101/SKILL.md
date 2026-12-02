@@ -1,6 +1,6 @@
-﻿---
-name: Network 101
-description: "This skill should be used when the user asks to 'set up a web server', 'configure HTTP or HTTPS', 'perform SNMP enumeration', 'configure SMB shares', 'test network services'..."
+---
+name: network-101
+description: "Use when configuring, testing, or enumerating core network services and protocols including HTTP/HTTPS, DNS, SMB shares, SNMP, TCP/UDP ports, and subnet routing."
 ---
 
 # Network 101

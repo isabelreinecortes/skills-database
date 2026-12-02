@@ -1,4 +1,4 @@
-﻿---
+---
 name: discord-bot-architect
 description: "Specialized skill for building production-ready Discord bots with Discord.js, slash commands, embeds, interactions, and event handling."
 ---
@@ -13,7 +13,6 @@ Modern Discord bot setup with Discord.js v14 and slash commands
 
 **When to use**: ['Building Discord bots with JavaScript/TypeScript', 'Need full gateway connection with events', 'Building bots with complex interactions']
 
-```javascript
 ```javascript
 // src/index.js
 const { Client, Collection, GatewayIntentBits, Events } = require('discord.js');
@@ -87,7 +86,21 @@ module.exports = {
 const { Events } = require('discord.js');
 
 module.exports = {
-  name: Event
+  name: Events.InteractionCreate,
+  async execute(interaction) {
+    if (!interaction.isChatInputCommand()) return;
+    const command = interaction.client.commands.get(interaction.commandName);
+    if (!command) return;
+    try {
+      await command.execute(interaction);
+    } catch (error) {
+      console.error(error);
+      const reply = { content: 'Error executing command!', ephemeral: true };
+      if (interaction.replied || interaction.deferred) await interaction.followUp(reply);
+      else await interaction.reply(reply);
+    }
+  }
+};
 ```
 
 ### Pycord Bot Foundation
@@ -96,7 +109,6 @@ Discord bot with Pycord (Python) and application commands
 
 **When to use**: ['Building Discord bots with Python', 'Prefer async/await patterns', 'Need good slash command support']
 
-```python
 ```python
 # main.py
 import os
@@ -166,7 +178,8 @@ class General(commands.Cog):
         embed.add_field(name="Latency", value=f"{round(self.bot.latency * 1000)}ms")
         await ctx.respond(embed=embed)
 
-    @commands.Cog.
+def setup(bot):
+    bot.add_cog(General(bot))
 ```
 
 ### Interactive Components Pattern
@@ -175,7 +188,6 @@ Using buttons, select menus, and modals for rich UX
 
 **When to use**: ['Need interactive user interfaces', 'Collecting user input beyond slash command options', 'Building menus, confirmations, or forms']
 
-```python
 ```javascript
 // Discord.js - Buttons and Select Menus
 const {
@@ -242,7 +254,13 @@ module.exports = {
       if (i.customId === 'confirm') {
         await i.update({ content: 'Confirmed!', components: [] });
         collector.stop();
-      } else if (i.custo
+      } else if (i.customId === 'cancel') {
+        await i.update({ content: 'Cancelled.', components: [] });
+        collector.stop();
+      }
+    });
+  }
+};
 ```
 
 ## Anti-Patterns
@@ -266,11 +284,7 @@ cause missed heartbeats and disconnections.
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Issue | critical | ## Acknowledge immediately, process later |
-| Issue | critical | ## Step 1: Enable in Developer Portal |
-| Issue | high | ## Use a separate deploy script (not on startup) |
-| Issue | critical | ## Never hardcode tokens |
-| Issue | high | ## Generate correct invite URL |
-| Issue | medium | ## Development: Use guild commands |
-| Issue | medium | ## Never block the event loop |
-| Issue | medium | ## Show modal immediately |
+| Interaction fails after 3 seconds ('Application did not respond') | critical | Call `interaction.deferReply()` immediately before any DB or API call > 2s |
+| Privileged intents crash bot on login | critical | Enable required Privileged Gateway Intents in the Discord Developer Portal or stick to slash commands |
+| Hitting global slash-command rate limits | high | Register commands in a dedicated deploy script (guild-scoped in dev, global on release) |
+| Hardcoded `DISCORD_TOKEN` committed to git | critical | Load tokens strictly from environment variables / secret managers and rotate immediately if leaked |

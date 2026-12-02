@@ -1,6 +1,6 @@
-﻿---
+---
 name: blockrun
-description: "Use when user needs capabilities Claude lacks (image generation, real-time X/Twitter data) or explicitly requests external models ('blockrun', 'use grok', 'use gpt', 'dall-e'..."
+description: "Use when the user needs external multi-model capabilities via BlockRun—such as image generation, live X/Twitter search, GPT, Grok, or DALL-E APIs."
 ---
 
 # BlockRun

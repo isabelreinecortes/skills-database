@@ -1,6 +1,6 @@
-﻿---
-name: SSH Penetration Testing
-description: "This skill should be used when the user asks to 'pentest SSH services', 'enumerate SSH configurations', 'brute force SSH credentials', 'exploit SSH vulnerabilities', 'perform..."
+---
+name: ssh-penetration-testing
+description: "Use when auditing SSH servers (`sshd_config`), enumerating auth methods and weak algorithms, testing key/credential security, or setting up SSH tunneling."
 ---
 
 # SSH Penetration Testing

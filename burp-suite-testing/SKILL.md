@@ -1,6 +1,6 @@
-﻿---
-name: Burp Suite Web Application Testing
-description: "This skill should be used when the user asks to 'intercept HTTP traffic', 'modify web requests', 'use Burp Suite for testing', 'perform web vulnerability scanning', 'test with..."
+---
+name: burp-suite-testing
+description: "Use when intercepting, modifying, or scanning HTTP/HTTPS web traffic with Burp Suite Proxy, Repeater, Intruder, Decoder, and active vulnerability scanners."
 ---
 
 # Burp Suite Web Application Testing

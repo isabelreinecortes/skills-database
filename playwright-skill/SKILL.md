@@ -1,6 +1,6 @@
-﻿---
+---
 name: playwright-skill
-description: "Complete browser automation with Playwright. Auto-detects dev servers, writes clean test scripts to /tmp."
+description: "Use when working with complete browser automation with Playwright. Auto-detects dev servers, writes clean test scripts to /tmp."
 ---
 
 **IMPORTANT - Path Resolution:**
@@ -370,7 +370,7 @@ const context = await browser.newContext(
 
 ## Advanced Usage
 
-For comprehensive Playwright API documentation, see [API_REFERENCE.md](API_REFERENCE.md):
+For comprehensive Playwright API documentation, see [API_REFERENCE.md](API_REFERENCE.md) (dependencies are declared in `package.json`):
 
 - Selectors & Locators best practices
 - Network interception & API mocking

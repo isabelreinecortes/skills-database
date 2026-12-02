@@ -1,6 +1,6 @@
-﻿---
-name: Privilege Escalation Methods
-description: "This skill should be used when the user asks to 'escalate privileges', 'get root access', 'become administrator', 'privesc techniques', 'abuse sudo', 'exploit SUID binaries'..."
+---
+name: privilege-escalation-methods
+description: "Use when assessing Windows and Linux privilege escalation paths—covering token impersonation, unquoted service paths, sudo/SUID abuse, and scheduled tasks."
 ---
 
 # Privilege Escalation Methods

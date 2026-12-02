@@ -1,6 +1,6 @@
-﻿---
+---
 name: algorithmic-art
-description: "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration."
+description: "Use when working with creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration."
 ---
 
 Algorithmic philosophies are computational aesthetic movements that are then expressed through code. Output .md files (philosophy), .html files (interactive viewer), and .js files (generative algorithms).

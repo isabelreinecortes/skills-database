@@ -1,6 +1,6 @@
-﻿---
+---
 name: pptx
-description: "Presentation creation, editing, and analysis for PowerPoint (.pptx) files including layouts, speaker notes, charts, and visual slides."
+description: "Use when working with presentation creation, editing, and analysis for PowerPoint (.pptx) files including layouts, speaker notes, charts, and visual slides."
 ---
 
 # PPTX creation, editing, and analysis

@@ -1,6 +1,6 @@
 ---
 name: systematic-debugging
-description: Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
+description: "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
 ---
 
 # Systematic Debugging
@@ -281,7 +281,8 @@ These techniques are part of systematic debugging and available in this director
 
 - **`root-cause-tracing.md`** - Trace bugs backward through call stack to find original trigger
 - **`defense-in-depth.md`** - Add validation at multiple layers after finding root cause
-- **`condition-based-waiting.md`** - Replace arbitrary timeouts with condition polling
+- **`condition-based-waiting.md`** & **`condition-based-waiting-example.ts`** - Replace arbitrary timeouts with condition polling
+- **`find-polluter.sh`** - Bisect test suites to isolate which test pollutes shared state
 
 **Related skills:**
 - **superpowers:test-driven-development** - For creating failing test case (Phase 4, Step 1)

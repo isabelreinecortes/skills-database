@@ -1,4 +1,4 @@
-﻿---
+---
 name: rag-engineer
 description: "Expert in building Retrieval-Augmented Generation systems. Masters embedding models, vector databases, chunking strategies, and retrieval optimization for LLM applications."
 ---
@@ -67,22 +67,27 @@ Combine semantic and keyword search
 
 ### ❌ Fixed Chunk Size
 
+**Why bad**: Blind 500-character slices cut tables, code blocks, and sentences in half.
+**Instead**: Split along structural boundaries (Markdown headings, AST nodes, paragraphs) with 10–15% contextual overlap.
+
 ### ❌ Embedding Everything
 
+**Why bad**: Indexing boilerplate navbars, changelogs, and duplicate files pollutes top-K retrieval.
+**Instead**: Clean, deduplicate, and enrich documents with metadata filters (`source`, `updated_at`, `tenant_id`) before embedding.
+
 ### ❌ Ignoring Evaluation
+
+**Why bad**: Tuning chunk size or prompts by 'vibes' on 3 queries masks severe recall regressions.
+**Instead**: Measure retrieval (`Recall@K`, `MRR`) and generation (`faithfulness`, `groundedness`) separately on a golden dataset.
 
 ## ⚠️ Sharp Edges
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Fixed-size chunking breaks sentences and context | high | Use semantic chunking that respects document structure: |
-| Pure semantic search without metadata pre-filtering | medium | Implement hybrid filtering: |
-| Using same embedding model for different content types | medium | Evaluate embeddings per content type: |
-| Using first-stage retrieval results directly | medium | Add reranking step: |
-| Cramming maximum context into LLM prompt | medium | Use relevance thresholds: |
-| Not measuring retrieval quality separately from generation | high | Separate retrieval evaluation: |
-| Not updating embeddings when source documents change | medium | Implement embedding refresh: |
-| Same retrieval strategy for all query types | medium | Implement hybrid search: |
+| Fixed-size chunking breaks tables and code | high | Use structure-aware Markdown/AST splitting with 10–15% overlap |
+| Vector-only search misses exact identifiers/SKUs | high | Combine BM25 lexical search + dense embeddings with Reciprocal Rank Fusion and reranking |
+| Stale or deleted source documents still retrieved | medium | Track document content hashes and delete/re-upsert chunk vectors atomically on source change |
+| Measuring end-to-end answers without retrieval metrics | high | Track `Recall@K` and `MRR` independently from answer faithfulness |
 
 ## Related Skills
 

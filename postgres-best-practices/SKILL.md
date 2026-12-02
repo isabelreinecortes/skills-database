@@ -1,6 +1,6 @@
-﻿---
-name: supabase-postgres-best-practices
-description: "Postgres performance optimization and best practices from Supabase."
+---
+name: postgres-best-practices
+description: "Use when working with postgres performance optimization and best practices from Supabase."
 ---
 
 # Supabase Postgres Best Practices
@@ -50,4 +50,4 @@ Each rule file contains:
 
 ## Full Compiled Document
 
-For the complete guide with all rules expanded: `AGENTS.md`
+For the complete guide with all rules expanded: `AGENTS.md` (version metadata in `metadata.json`).

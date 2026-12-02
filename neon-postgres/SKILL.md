@@ -1,6 +1,6 @@
-﻿---
+---
 name: neon-postgres
-description: "Expert patterns for Neon serverless Postgres, branching, connection pooling, and Prisma/Drizzle integration Use when: neon database, serverless postgres, database branching..."
+description: "Use when building with Neon serverless Postgres—covering database branching, PgBouncer connection pooling, scale-to-zero tuning, and Prisma/Drizzle integration."
 ---
 
 # Neon Postgres
@@ -45,11 +45,6 @@ Use pooled endpoint for application, direct for migrations.
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Issue | high | See docs |
-| Issue | high | See docs |
-| Issue | high | See docs |
-| Issue | medium | See docs |
-| Issue | medium | See docs |
-| Issue | low | See docs |
-| Issue | medium | See docs |
-| Issue | high | See docs |
+| Serverless functions exhausting Postgres connections | high | Use the pooled `-pooler` host for app traffic and the direct host for schema migrations |
+| Cold-start latency after scale-to-zero suspend | medium | Configure appropriate auto-suspend delay or use `@neondatabase/serverless` HTTP/WebSocket driver |
+| Running migrations directly against main in CI | high | Create ephemeral Neon branches per PR preview and delete them when merged |

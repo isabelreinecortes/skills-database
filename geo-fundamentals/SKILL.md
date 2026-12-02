@@ -1,6 +1,6 @@
 ---
 name: geo-fundamentals
-description: Generative Engine Optimization for AI search engines (ChatGPT, Claude, Perplexity).
+description: "Use when working with generative Engine Optimization for AI search engines (ChatGPT, Claude, Perplexity)."
 allowed-tools: Read, Glob, Grep
 ---
 

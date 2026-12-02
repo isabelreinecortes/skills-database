@@ -1,4 +1,4 @@
-﻿---
+---
 name: marketing-psychology
 description: "When the user wants to apply psychological principles, mental models, or behavioral science to marketing."
 ---
@@ -449,3 +449,8 @@ If you need more context:
 - **popup-cro**: Use triggers and psychology in popups
 - **pricing-page optimization**: See page-cro for pricing psychology
 - **ab-test-setup**: Test psychological hypotheses
+
+## Ethical Guardrails & Common Mistakes
+
+- **Never use deceptive dark patterns**: Fake countdown timers, fabricated scarcity, or hidden recurring charges erode trust and violate consumer law.
+- **Test one principle per experiment**: Validate framing/anchoring changes via controlled A/B tests rather than stacking conflicting triggers.

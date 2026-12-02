@@ -1,4 +1,4 @@
-﻿---
+---
 name: frontend-dev-guidelines
 description: "Frontend development guidelines for React/TypeScript applications. Use when creating components, pages, features, fetching data, styling, routing, or working with frontend code."
 ---
@@ -63,7 +63,7 @@ Creating a feature? Set up this structure:
 | `~components` | `src/components` | `import { SuspenseLoader } from '~components/SuspenseLoader'` |
 | `~features` | `src/features` | `import { authApi } from '~features/auth'` |
 
-Defined in: [vite.config.ts](../../vite.config.ts) lines 180-185
+Defined in your project's `vite.config.ts` (`resolve.alias` configuration).
 
 ---
 

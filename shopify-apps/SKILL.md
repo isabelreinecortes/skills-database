@@ -1,6 +1,6 @@
-﻿---
+---
 name: shopify-apps
-description: "Expert patterns for Shopify app development including Remix/React Router apps, embedded apps with App Bridge, webhook handling, GraphQL Admin API, Polaris components, billing..."
+description: "Use when building embedded Shopify apps with Remix/React Router, App Bridge, GraphQL Admin API, Polaris UI, billing, and HMAC-verified webhooks."
 ---
 
 # Shopify Apps
@@ -23,19 +23,24 @@ Secure webhook processing with HMAC verification
 
 ### ❌ REST API for New Apps
 
+**Why bad**: Shopify's Admin REST API is legacy/deprecated for new public apps and lacks bulk/cost efficiency.
+**Instead**: Build all queries and mutations against the Shopify GraphQL Admin API.
+
 ### ❌ Webhook Processing Before Response
 
+**Why bad**: Shopify times out webhook deliveries after 5 seconds and retries/disables slow endpoints.
+**Instead**: Verify `X-Shopify-Hmac-Sha256`, enqueue the payload to a background worker, and return `200 OK` immediately.
+
 ### ❌ Polling Instead of Webhooks
+
+**Why bad**: Polling orders/products drains leaky-bucket GraphQL query cost points.
+**Instead**: Register declarative webhooks in `shopify.app.toml` (including mandatory GDPR compliance topics).
 
 ## ⚠️ Sharp Edges
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Issue | high | ## Respond immediately, process asynchronously |
-| Issue | high | ## Check rate limit headers |
-| Issue | high | ## Request protected customer data access |
-| Issue | medium | ## Use TOML only (recommended) |
-| Issue | medium | ## Handle both URL formats |
-| Issue | high | ## Use GraphQL for all new code |
-| Issue | high | ## Use latest App Bridge via script tag |
-| Issue | high | ## Implement all GDPR handlers |
+| Webhook timeout (> 5s) causing disabling | high | Verify HMAC, enqueue job asynchronously, and return HTTP `200` immediately |
+| Missing mandatory privacy webhooks | critical | Implement `customers/data_request`, `customers/redact`, and `shop/redact` handlers |
+| GraphQL query cost throttling | high | Inspect `extensions.cost.throttleStatus` and use `bulkOperationRunQuery` for large exports |
+| App Bridge auth session drift in iframes | high | Use Shopify App Bridge session tokens (never third-party cookies) for embedded requests |

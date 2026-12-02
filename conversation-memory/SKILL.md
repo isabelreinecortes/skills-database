@@ -1,6 +1,6 @@
-﻿---
+---
 name: conversation-memory
-description: "Persistent memory systems for LLM conversations including short-term, long-term, and entity-based memory Use when: conversation memory, remember, memory persistence, long-term..."
+description: "Use when building persistent short-term, episodic, or entity-based memory systems for multi-session LLM chat assistants with tenant-isolated retrieval."
 ---
 
 # Conversation Memory
@@ -14,7 +14,7 @@ and context. You've seen systems that remember everything (and overwhelm context
 and systems that forget too much (frustrating users).
 
 Your core principles:
-1. Memory types differ—short-term, lo
+1. Memory types differ—short-term working context, episodic session summaries, and long-term entity facts require distinct stores and TTLs.
 
 ## Capabilities
 
@@ -43,17 +43,26 @@ Include relevant memories in prompts
 
 ### ❌ Remember Everything
 
+**Why bad**: Persisting every trivial utterance floods retrieval with noise and raises privacy liability.
+**Instead**: Extract only durable user preferences, decisions, and entity facts worth recalling later.
+
 ### ❌ No Memory Retrieval
 
+**Why bad**: Writing memories to a database without hybrid semantic + entity lookup renders stored memory useless.
+**Instead**: Retrieve top-K relevant, recency-weighted memories per turn and inject them concisely.
+
 ### ❌ Single Memory Store
+
+**Why bad**: Using a flat vector store for structured profile attributes causes stale/conflicting facts.
+**Instead**: Combine a structured key/entity store (for mutable facts) with vector search (for episodic context).
 
 ## ⚠️ Sharp Edges
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Memory store grows unbounded, system slows | high | // Implement memory lifecycle management |
-| Retrieved memories not relevant to current query | high | // Intelligent memory retrieval |
-| Memories from one user accessible to another | critical | // Strict user isolation in memory |
+| Memory store grows unbounded, system slows | high | Enforce TTLs, importance thresholds, and periodic consolidation jobs |
+| Retrieved memories not relevant to current query | high | Combine semantic similarity, entity matching, and recency weighting with a relevance cutoff |
+| Memories from one user accessible to another | critical | Partition all vector/DB queries strictly by authenticated `user_id` and `tenant_id` |
 
 ## Related Skills
 

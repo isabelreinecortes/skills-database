@@ -1,4 +1,4 @@
-﻿---
+---
 name: ab-test-setup
 description: "When the user wants to plan, design, or implement an A/B test or experiment."
 ---

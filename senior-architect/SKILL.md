@@ -1,6 +1,6 @@
-﻿---
+---
 name: senior-architect
-description: "Comprehensive software architecture skill for designing scalable, maintainable systems using ReactJS, NextJS, NodeJS, Express, React Native, Swift, Kotlin, Flutter, Postgres..."
+description: "Use when designing scalable full-stack architectures, evaluating system trade-offs, defining service boundaries, or selecting frontend, backend, and database stacks."
 ---
 
 # Senior Architect

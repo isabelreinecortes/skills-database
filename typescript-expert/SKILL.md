@@ -1,6 +1,6 @@
-﻿---
+---
 name: typescript-expert
-description: "TypeScript and JavaScript expert with deep knowledge of type-level programming, performance optimization, monorepo management, migration strategies, and modern tooling."
+description: "Use for typeScript and JavaScript expert with deep knowledge of type-level programming, performance optimization, monorepo management, migration strategies, and modern tooling."
 ---
 
 # TypeScript Expert

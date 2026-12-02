@@ -1,6 +1,6 @@
-﻿---
+---
 name: nestjs-expert
-description: "Nest.js framework expert specializing in module architecture, dependency injection, middleware, guards, interceptors, testing with Jest/Supertest, TypeORM/Mongoose integration..."
+description: "Use when building or debugging NestJS backends—covering modular architecture, dependency injection, guards, pipes, interceptors, TypeORM/Prisma, and Jest/Supertest."
 ---
 
 # Nest.js Expert

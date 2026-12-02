@@ -1,6 +1,6 @@
-﻿---
+---
 name: production-code-audit
-description: "Autonomously deep-scan entire codebase line-by-line, understand architecture and patterns, then systematically transform it to production-grade, corporate-level professional..."
+description: "Use when conducting a deep, line-by-line production readiness audit of a codebase across architecture, security, error handling, performance, and maintainability."
 ---
 
 # Production Code Audit

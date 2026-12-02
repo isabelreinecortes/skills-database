@@ -1,4 +1,4 @@
-﻿---
+---
 name: free-tool-strategy
 description: "When the user wants to plan, evaluate, or build a free tool for marketing purposes — lead generation, SEO value, or brand awareness."
 ---

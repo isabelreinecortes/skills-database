@@ -1,6 +1,6 @@
-﻿---
-name: Top 100 Web Vulnerabilities Reference
-description: "This skill should be used when the user asks to 'identify web application vulnerabilities', 'explain common security flaws', 'understand vulnerability categories', 'learn about..."
+---
+name: top-web-vulnerabilities
+description: "Use when identifying, classifying, or remediating OWASP and top 100 web application security vulnerabilities across injection, auth, access control, and SSRF."
 ---
 
 # Top 100 Web Vulnerabilities Reference

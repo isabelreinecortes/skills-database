@@ -1,6 +1,6 @@
-﻿---
-name: Cloud Penetration Testing
-description: "This skill should be used when the user asks to 'perform cloud penetration testing', 'assess Azure or AWS or GCP security', 'enumerate cloud resources', 'exploit cloud..."
+---
+name: cloud-penetration-testing
+description: "Use when conducting security assessments or penetration tests across AWS, Azure, or Google Cloud—covering identity enumeration, storage exposure, and cloud privilege escalation."
 ---
 
 # Cloud Penetration Testing

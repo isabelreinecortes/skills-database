@@ -1,8 +1,7 @@
-﻿---
-name: theme-factory
-description: "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc."
 ---
-
+name: theme-factory
+description: "Use when working with toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc."
+---
 
 # Theme Factory Skill
 

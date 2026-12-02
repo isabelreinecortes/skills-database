@@ -1,6 +1,6 @@
-﻿---
-name: SMTP Penetration Testing
-description: "This skill should be used when the user asks to 'perform SMTP penetration testing', 'enumerate email users', 'test for open mail relays', 'grab SMTP banners', 'brute force..."
+---
+name: smtp-penetration-testing
+description: "Use when testing SMTP mail servers for user enumeration (`VRFY`/`EXPN`/`RCPT TO`), banner disclosure, open relay misconfigurations, and auth security."
 ---
 
 # SMTP Penetration Testing

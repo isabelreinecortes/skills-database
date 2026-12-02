@@ -1,6 +1,6 @@
-﻿---
-name: Claude Code Guide
-description: "Master guide for using Claude Code effectively. Includes configuration templates, prompting strategies 'Thinking' keywords, debugging techniques, and best practices for..."
+---
+name: claude-code-guide
+description: "Use when configuring, prompting, or debugging Claude Code workflows—covering CLAUDE.md setup, extended thinking triggers, slash commands, and MCP integration."
 ---
 
 # Claude Code Guide

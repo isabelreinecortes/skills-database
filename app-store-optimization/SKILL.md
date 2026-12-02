@@ -1,6 +1,6 @@
 ---
 name: app-store-optimization
-description: Complete App Store Optimization (ASO) toolkit for researching, optimizing, and tracking mobile app performance on Apple App Store and Google Play Store
+description: "Use when working with complete App Store Optimization (ASO) toolkit for researching, optimizing, and tracking mobile app performance on Apple App Store and Google Play Store."
 ---
 
 # App Store Optimization (ASO) Skill
@@ -391,6 +391,15 @@ This skill works well with:
 - **Localization Skills**: For managing multi-language content
 - **Design Skills**: For creating optimized visual assets
 - **Marketing Skills**: For coordinating broader launch campaigns
+
+## Bundled Scripts & Examples
+
+Use the standalone Python modules in this directory (see [`HOW_TO_USE.md`](./HOW_TO_USE.md), [`sample_input.json`](./sample_input.json), and [`expected_output.json`](./expected_output.json) for schemas and sample payloads):
+
+- `aso_scorer.py` — Compute composite ASO health score
+- `keyword_analyzer.py` & `metadata_optimizer.py` — Analyze keywords and optimize store titles/subtitles/descriptions
+- `competitor_analyzer.py` & `review_analyzer.py` — Benchmark competitors and mine user review sentiment
+- `ab_test_planner.py`, `localization_helper.py`, `launch_checklist.py` — Plan store listing experiments, localizations, and release readiness
 
 ## Version & Updates
 

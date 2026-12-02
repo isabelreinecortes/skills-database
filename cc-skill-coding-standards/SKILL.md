@@ -1,8 +1,6 @@
 ---
-name: coding-standards
-description: Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development.
-author: affaan-m
-version: "1.0"
+name: cc-skill-coding-standards
+description: "Use when working with universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development."
 ---
 
 # Coding Standards & Best Practices

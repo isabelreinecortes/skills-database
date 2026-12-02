@@ -1,6 +1,6 @@
 ---
 name: seo-fundamentals
-description: SEO fundamentals, E-E-A-T, Core Web Vitals, and Google algorithm principles.
+description: "Use when working with sEO fundamentals, E-E-A-T, Core Web Vitals, and Google algorithm principles."
 allowed-tools: Read, Glob, Grep
 ---
 
@@ -123,6 +123,16 @@ allowed-tools: Read, Glob, Grep
 | Core Web Vitals | PageSpeed Insights |
 | Indexing | Search Console |
 | Backlinks | Ahrefs, Semrush |
+
+---
+
+## 9. Bundled Validation Script
+
+Run [`scripts/seo_checker.py`](./scripts/seo_checker.py) to audit pages for title length, meta descriptions, heading hierarchy (`H1`–`H6`), image `alt` attributes, canonical tags, and Open Graph tags:
+
+```bash
+python scripts/seo_checker.py <project_or_html_path>
+```
 
 ---
 

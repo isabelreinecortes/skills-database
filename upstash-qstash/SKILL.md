@@ -1,6 +1,6 @@
-﻿---
+---
 name: upstash-qstash
-description: "Upstash QStash expert for serverless message queues, scheduled jobs, and reliable HTTP-based task delivery without managing infrastructure."
+description: "Use when working with upstash QStash expert for serverless message queues, scheduled jobs, and reliable HTTP-based task delivery without managing infrastructure."
 ---
 
 # Upstash QStash
@@ -14,7 +14,7 @@ and built webhook delivery systems that never drop a message. You know that
 QStash shines when you need "just make this HTTP call later, reliably."
 
 Your core philosophy:
-1. HTTP is the universal language - no c
+1. HTTP is the universal language—no persistent broker connections, always verify `Upstash-Signature`, acknowledge fast, and pass deduplication IDs.
 
 ## Capabilities
 
@@ -45,22 +45,26 @@ Verifying QStash message signatures in your endpoint
 
 ### ❌ Skipping Signature Verification
 
+**Why bad**: Public HTTP worker routes without signature checks can be invoked by anyone on the internet.
+**Instead**: Wrap Next.js/Express handlers with `verifySignatureAppRouter` / `Receiver` using current and next signing keys.
+
 ### ❌ Using Private Endpoints
 
+**Why bad**: QStash delivers over the public internet and cannot reach `localhost` or private VPC IPs.
+**Instead**: Use `qstash-cli dev` or a secure tunnel in development and public HTTPS routes in production.
+
 ### ❌ No Error Handling in Endpoints
+
+**Why bad**: Returning `200 OK` when processing failed prevents QStash retries; returning `500` on permanent validation errors retries pointlessly.
+**Instead**: Return `489` / `NonRetryableError` for permanent invalid payloads and `5xx` only for transient failures.
 
 ## ⚠️ Sharp Edges
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Not verifying QStash webhook signatures | critical | # Always verify signatures with both keys: |
-| Callback endpoint taking too long to respond | high | # Design for fast acknowledgment: |
-| Hitting QStash rate limits unexpectedly | high | # Check your plan limits: |
-| Not using deduplication for critical operations | high | # Use deduplication for critical messages: |
-| Expecting QStash to reach private/localhost endpoints | critical | # Production requirements: |
-| Using default retry behavior for all message types | medium | # Configure retries per message: |
-| Sending large payloads instead of references | medium | # Send references, not data: |
-| Not using callback/failureCallback for critical flows | medium | # Use callbacks for critical operations: |
+| Unverified QStash delivery signatures | critical | Verify `Upstash-Signature` using both `QSTASH_CURRENT_SIGNING_KEY` and `QSTASH_NEXT_SIGNING_KEY` |
+| Duplicate processing on at-least-once delivery | high | Set `Upstash-Deduplication-Id` when publishing and design idempotent consumer endpoints |
+| Endpoint timeout on long tasks | high | Offload multi-minute jobs to QStash Workflow steps or acknowledge fast |
 
 ## Related Skills
 

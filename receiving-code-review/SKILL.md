@@ -1,6 +1,6 @@
-﻿---
+---
 name: receiving-code-review
-description: "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and..."
+description: "Use when receiving code review feedback—verify technical claims against the codebase before applying changes rather than blindly accepting questionable suggestions."
 ---
 
 # Code Review Reception

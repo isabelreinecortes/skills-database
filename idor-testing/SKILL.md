@@ -1,6 +1,6 @@
-﻿---
-name: IDOR Vulnerability Testing
-description: "This skill should be used when the user asks to 'test for insecure direct object references,' 'find IDOR vulnerabilities,' 'exploit broken access control,' 'enumerate user IDs..."
+---
+name: idor-testing
+description: "Use when testing APIs and web apps for Insecure Direct Object References (IDOR/BOLA), horizontal/vertical access control bypasses, and predictable object IDs."
 ---
 
 # IDOR Vulnerability Testing

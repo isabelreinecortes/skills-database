@@ -1,6 +1,6 @@
-﻿---
+---
 name: github-workflow-automation
-description: "Automate GitHub workflows with AI assistance. Includes PR reviews, issue triage, CI/CD integration, and Git operations."
+description: "Use when working with automate GitHub workflows with AI assistance. Includes PR reviews, issue triage, CI/CD integration, and Git operations."
 ---
 
 # 🔧 GitHub Workflow Automation
@@ -123,7 +123,6 @@ Brief description of what this PR does.
    // Suggested
    user?.profile?.name ?? "Unknown";
    ```
-````
 
 2. **Line 78**: Consider error handling
    ```javascript
@@ -139,7 +138,6 @@ Brief description of what this PR does.
 
 - No sensitive data exposure detected
 - API key handling looks correct
-
 ````
 
 ### 1.3 Focused Reviews
@@ -164,7 +162,7 @@ Brief description of what this PR does.
     done
 
     # Send to AI with full file context
-````
+```
 
 ---
 

@@ -1,6 +1,6 @@
-﻿---
-name: Metasploit Framework
-description: "This skill should be used when the user asks to 'use Metasploit for penetration testing', 'exploit vulnerabilities with msfconsole', 'create payloads with msfvenom', 'perform..."
+---
+name: metasploit-framework
+description: "Use when conducting authorized exploitation, payload generation, session management, and post-exploitation workflows with Metasploit (`msfconsole`, `msfvenom`, Meterpreter)."
 ---
 
 # Metasploit Framework

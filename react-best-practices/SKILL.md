@@ -1,5 +1,5 @@
-﻿---
-name: vercel-react-best-practices
+---
+name: react-best-practices
 description: "React and Next.js performance optimization guidelines from Vercel Engineering. Use when writing, reviewing, or refactoring React/Next.js code."
 ---
 
@@ -118,4 +118,4 @@ Each rule file contains:
 
 ## Full Compiled Document
 
-For the complete guide with all rules expanded: `AGENTS.md`
+For the complete guide with all rules expanded: `AGENTS.md` (version metadata in `metadata.json`).

@@ -1,4 +1,4 @@
-﻿---
+---
 name: pdf
 description: "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms."
 ---
@@ -287,7 +287,8 @@ with open("encrypted.pdf", "wb") as output:
 
 ## Next Steps
 
-- For advanced pypdfium2 usage, see reference.md
-- For JavaScript libraries (pdf-lib), see reference.md
-- If you need to fill out a PDF form, follow the instructions in forms.md
-- For troubleshooting guides, see reference.md
+- For advanced pypdfium2 usage, JavaScript (`pdf-lib`), and troubleshooting guides, see [`reference.md`](./reference.md)
+- If you need to fill out a PDF form, follow [`forms.md`](./forms.md) and use the bundled helper scripts in `scripts/`:
+  - `scripts/check_fillable_fields.py` & `scripts/extract_form_field_info.py` — inspect interactive PDF form fields
+  - `scripts/fill_fillable_fields.py` & `scripts/fill_pdf_form_with_annotations.py` — populate fillable or non-fillable forms
+  - `scripts/convert_pdf_to_images.py`, `scripts/create_validation_image.py`, `scripts/check_bounding_boxes.py` (with unit tests in `scripts/check_bounding_boxes_test.py`) — visually verify field placement and bounding boxes

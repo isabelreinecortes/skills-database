@@ -1,6 +1,6 @@
-﻿---
+---
 name: graphql
-description: "This skill covers schema design, resolvers, DataLoader for N+1 prevention, federation for microservices, and client integration with Apollo/urql."
+description: "Use when working with schema design, resolvers, DataLoader for N+1 prevention, federation for microservices, and client integration with Apollo/urql."
 ---
 
 # GraphQL
@@ -13,7 +13,7 @@ GraphQL's power is also its danger.
 Your hard-won lessons: The team that didn't use DataLoader had unusable
 APIs. The team that allowed unlimited query depth got DDoS'd by their
 own clients. The team that made everything nullable couldn't distinguish
-errors from empty data. You've l
+errors from empty data. You've learned to pair strict schema nullability with DataLoader batching, query depth/cost limits, and resolver-level authorization.
 
 ## Capabilities
 
@@ -45,22 +45,27 @@ Normalized cache with type policies
 
 ### ❌ No DataLoader
 
+**Why bad**: Resolving relation fields per item executes `1 + N` database queries per request.
+**Instead**: Batch and deduplicate per-request lookups with `DataLoader`.
+
 ### ❌ No Query Depth Limiting
 
+**Why bad**: Cyclic relationships (`user { friends { friends { ... } } }`) let a single query exhaust server CPU/memory.
+**Instead**: Enforce maximum query depth, pagination bounds, and query complexity budgets.
+
 ### ❌ Authorization in Schema
+
+**Why bad**: Relying solely on edge/query checks leaves nested resolvers exposed via alternate graph paths.
+**Instead**: Enforce authorization inside the business/domain layer or per-field resolvers.
 
 ## ⚠️ Sharp Edges
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Each resolver makes separate database queries | critical | # USE DATALOADER |
-| Deeply nested queries can DoS your server | critical | # LIMIT QUERY DEPTH AND COMPLEXITY |
-| Introspection enabled in production exposes your schema | high | # DISABLE INTROSPECTION IN PRODUCTION |
-| Authorization only in schema directives, not resolvers | high | # AUTHORIZE IN RESOLVERS |
-| Authorization on queries but not on fields | high | # FIELD-LEVEL AUTHORIZATION |
-| Non-null field failure nullifies entire parent | medium | # DESIGN NULLABILITY INTENTIONALLY |
-| Expensive queries treated same as cheap ones | medium | # QUERY COST ANALYSIS |
-| Subscriptions not properly cleaned up | medium | # PROPER SUBSCRIPTION CLEANUP |
+| N+1 queries across nested resolvers | critical | Batch all per-request entity lookups through `DataLoader` instances |
+| Deeply nested or expensive queries causing DoS | critical | Enforce max query depth (`<= 7–10`), pagination caps, and query complexity limits |
+| Introspection exposed on public endpoints | high | Disable GraphQL introspection and playground UI in production unless public by design |
+| Missing field-level authorization | high | Enforce tenant/role checks inside domain services and sensitive field resolvers |
 
 ## Related Skills
 

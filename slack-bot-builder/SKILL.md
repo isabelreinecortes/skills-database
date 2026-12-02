@@ -1,4 +1,4 @@
-﻿---
+---
 name: slack-bot-builder
 description: "Build Slack apps using the Bolt framework across Python, JavaScript, and Java. Use when: slack bot, slack app, bolt framework, block kit, slash command."
 ---
@@ -247,17 +247,14 @@ app = App(
     )
 )
 
-# OAuth routes are handled a
+# OAuth routes (/slack/install and /slack/oauth_redirect) are handled automatically by Bolt
 ```
 
 ## ⚠️ Sharp Edges
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Issue | critical | ## Acknowledge immediately, process later |
-| Issue | critical | ## Proper state validation |
-| Issue | critical | ## Never hardcode or log tokens |
-| Issue | high | ## Request minimum required scopes |
-| Issue | medium | ## Know and respect the limits |
-| Issue | high | ## Socket Mode: Only for development |
-| Issue | critical | ## Bolt handles this automatically |
+| Slash command / interaction 3-second timeout | critical | Call `await ack()` immediately, then post updates asynchronously via `respond()` or `client.chat.postMessage` |
+| Unverified incoming Slack webhooks | critical | Verify `X-Slack-Signature` and `X-Slack-Request-Timestamp` (built into Bolt `SigningSecret`) |
+| Socket Mode used in multi-instance production | high | Use HTTP Request URLs behind HTTPS in production; reserve Socket Mode for local dev or firewall-restricted hosts |
+| Slack Web API `429` rate limiting | medium | Respect `Retry-After` headers (Tier 1–4 limits) and batch notifications |

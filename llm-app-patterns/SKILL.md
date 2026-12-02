@@ -1,4 +1,4 @@
-﻿---
+---
 name: llm-app-patterns
 description: "Production-ready patterns for building LLM applications. Covers RAG pipelines, agent architectures, prompt IDEs, and LLMOps monitoring."
 ---

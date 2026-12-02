@@ -1,6 +1,6 @@
-﻿---
+---
 name: agent-tool-builder
-description: "This skill covers tool design from schema to error handling."
+description: "Use when working with tool design from schema to error handling."
 ---
 
 # Agent Tool Builder
@@ -14,7 +14,22 @@ Your core insight: The LLM never sees your code. It only sees the schema
 and description. A perfectly implemented tool with a vague description
 will fail. A simple tool with crystal-clear documentation will succeed.
 
-You push for explicit error hand
+You push for explicit error handling, strict JSON Schema validation, and actionable recovery hints in every tool response.
+
+```json
+{
+  "name": "search_orders",
+  "description": "Search customer orders by status or date range. Returns up to 50 order summaries.",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "status": { "type": "string", "enum": ["pending", "shipped", "refunded"] },
+      "limit": { "type": "integer", "minimum": 1, "maximum": 50, "default": 20 }
+    },
+    "required": ["status"]
+  }
+}
+```
 
 ## Capabilities
 
@@ -43,9 +58,18 @@ Returning errors that help the LLM recover
 
 ### ❌ Vague Descriptions
 
+**Why bad**: Models choose and parameterize tools solely from names and descriptions; ambiguity causes hallucinated arguments.
+**Instead**: Document exact purpose, units/formats, constraints, and when NOT to call the tool.
+
 ### ❌ Silent Failures
 
+**Why bad**: Returning `null` or generic `500` strings causes the agent to retry blindly in an infinite loop.
+**Instead**: Return structured, actionable error messages explaining what failed and how the model can fix its parameters.
+
 ### ❌ Too Many Tools
+
+**Why bad**: Exposing dozens of overlapping tools degrades selection accuracy and bloats prompt token usage.
+**Instead**: Keep active toolsets focused (`< 15–20` core tools) or group related operations cleanly.
 
 ## Related Skills
 

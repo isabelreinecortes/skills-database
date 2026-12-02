@@ -1,6 +1,6 @@
-﻿---
+---
 name: file-organizer
-description: "Intelligently organizes files and folders by understanding context, finding duplicates, and suggesting better organizational structures."
+description: "Use when working with intelligently organizes files and folders by understanding context, finding duplicates, and suggesting better organizational structures."
 ---
 
 # File Organizer

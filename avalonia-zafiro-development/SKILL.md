@@ -1,6 +1,6 @@
 ---
 name: avalonia-zafiro-development
-description: Mandatory skills, conventions, and behavioral rules for Avalonia UI development using the Zafiro toolkit.
+description: "Use when working with mandatory skills, conventions, and behavioral rules for Avalonia UI development using the Zafiro toolkit."
 ---
 
 # Avalonia Zafiro Development
@@ -27,3 +27,8 @@ This skill defines the mandatory conventions and behavioral rules for developing
 1.  **Search First**: Search the codebase for similar implementations or existing Zafiro helpers.
 2.  **Reusable Extensions**: If a helper is missing, propose a new reusable extension method instead of inlining complex logic.
 3.  **Reactive Pipelines**: Ensure DynamicData operators are used instead of plain Rx where applicable.
+
+## Common Mistakes & Verification
+
+- **Never duplicate XAML layout boilerplate**: Prefer shared `Zafiro.Avalonia` styles, generic containers, and reactive ViewModels.
+- **Verify bindings**: Ensure compiled bindings (`x:DataType`) resolve cleanly with zero build warnings.

@@ -1,6 +1,6 @@
-﻿---
-name: Linux Privilege Escalation
-description: "This skill should be used when the user asks to 'escalate privileges on Linux', 'find privesc vectors on Linux systems', 'exploit sudo misconfigurations', 'abuse SUID..."
+---
+name: linux-privilege-escalation
+description: "Use when enumerating and exploiting Linux privilege escalation vectors: sudo misconfigurations, SUID/SGID binaries, capabilities, cron jobs, and kernel exposures."
 ---
 
 # Linux Privilege Escalation

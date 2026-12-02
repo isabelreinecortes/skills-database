@@ -1,4 +1,4 @@
-﻿---
+---
 name: analytics-tracking
 description: "When the user wants to set up, improve, or audit analytics tracking and measurement."
 ---

@@ -1,6 +1,6 @@
-﻿---
+---
 name: verification-before-completion
-description: "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any..."
+description: "Use when working with use before claiming any task, bugfix, or build is complete—always run fresh verification commands and confirm actual output before reporting success."
 ---
 
 # Verification Before Completion

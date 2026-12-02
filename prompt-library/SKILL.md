@@ -1,6 +1,6 @@
-﻿---
+---
 name: prompt-library
-description: "Curated collection of high-quality prompts for various use cases."
+description: "Use when working with curated collection of high-quality prompts for various use cases."
 ---
 
 # 📝 Prompt Library

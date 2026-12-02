@@ -1,4 +1,4 @@
-﻿---
+---
 name: xlsx
 description: "Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization."
 ---
@@ -92,7 +92,7 @@ df.to_excel('output.xlsx', index=False)
 
 ## Excel File Workflows
 
-## CRITICAL: Use Formulas, Not Hardcoded Values
+### CRITICAL: Use Formulas, Not Hardcoded Values
 
 **Always use Excel formulas instead of calculating values in Python and hardcoding them.** This ensures the spreadsheet remains dynamic and updateable.
 

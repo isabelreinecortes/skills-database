@@ -1,4 +1,4 @@
-﻿---
+---
 name: telegram-mini-app
 description: "Expert in building Telegram Mini Apps (TWA) - web apps that run inside Telegram with native-like experience. Use when: telegram mini app, TWA, telegram web app, TON app, mini app."
 ---

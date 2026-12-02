@@ -1,4 +1,4 @@
-﻿---
+---
 name: signup-flow-cro
 description: "When the user wants to optimize signup, registration, account creation, or trial activation flows."
 ---

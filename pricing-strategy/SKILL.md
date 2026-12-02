@@ -1,6 +1,6 @@
-﻿---
+---
 name: pricing-strategy
-description: "This skill covers pricing research, tier structure, and packaging strategy."
+description: "Use when working with pricing research, tier structure, and packaging strategy."
 ---
 
 # Pricing Strategy

@@ -1,6 +1,6 @@
-﻿---
-name: Shodan Reconnaissance and Pentesting
-description: "This skill should be used when the user asks to 'search for exposed devices on the internet,' 'perform Shodan reconnaissance,' 'find vulnerable services using Shodan,' 'scan IP..."
+---
+name: shodan-reconnaissance
+description: "Use when performing passive internet reconnaissance with Shodan CLI and search dorks to identify exposed services, banners, certificates, and vulnerable assets."
 ---
 
 # Shodan Reconnaissance and Pentesting

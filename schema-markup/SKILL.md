@@ -1,4 +1,4 @@
-﻿---
+---
 name: schema-markup
 description: "When the user wants to add, fix, or optimize schema markup and structured data on their site."
 ---

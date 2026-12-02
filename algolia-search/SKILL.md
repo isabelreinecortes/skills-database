@@ -1,6 +1,6 @@
-﻿---
+---
 name: algolia-search
-description: "Expert patterns for Algolia search implementation, indexing strategies, React InstantSearch, and relevance tuning Use when: adding search to, algolia, instantsearch, search..."
+description: "Use when implementing Algolia search, index configuration, batched record sync, secured API keys, relevance tuning, or React InstantSearch UI."
 ---
 
 # Algolia Search Integration
@@ -55,11 +55,7 @@ Best practices:
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Issue | critical | See docs |
-| Issue | high | See docs |
-| Issue | medium | See docs |
-| Issue | medium | See docs |
-| Issue | medium | See docs |
-| Issue | medium | See docs |
-| Issue | medium | See docs |
-| Issue | medium | See docs |
+| Exposing Admin API Key in frontend bundle | critical | Only expose the Search-Only API Key or short-lived Secured API Keys to browsers |
+| Reindexing one record per HTTP request | high | Batch `saveObjects` / `partialUpdateObjects` in chunks of 1,000–10,000 records |
+| Unconfigured `searchableAttributes` order | medium | Rank key fields (`title`, `tags`, `description`) explicitly with `unordered()` where appropriate |
+| Overusing `deleteBy` in hot paths | medium | Track `objectID`s and use batched `deleteObjects` instead |

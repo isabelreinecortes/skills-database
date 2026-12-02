@@ -1,8 +1,6 @@
 ---
-name: frontend-patterns
-description: Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices.
-author: affaan-m
-version: "1.0"
+name: cc-skill-frontend-patterns
+description: "Use when working with frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices."
 ---
 
 # Frontend Development Patterns
@@ -631,3 +629,8 @@ export function Modal({ isOpen, onClose, children }: ModalProps) {
 ```
 
 **Remember**: Modern frontend patterns enable maintainable, performant user interfaces. Choose patterns that fit your project complexity.
+
+## Common Anti-Patterns & Verification
+
+- **Avoid derived state in `useEffect`**: Compute derived values during render (`useMemo` when expensive) instead of syncing state via effects.
+- **Verify bundle & accessibility**: Confirm keyboard navigation, ARIA labels on icon buttons, and absence of client waterfalls.

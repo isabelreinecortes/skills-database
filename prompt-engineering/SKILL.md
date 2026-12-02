@@ -1,6 +1,6 @@
-﻿---
+---
 name: prompt-engineering
-description: "Expert guide on prompt engineering patterns, best practices, and optimization techniques."
+description: "Use when working with expert guide on prompt engineering patterns, best practices, and optimization techniques."
 ---
 
 # Prompt Engineering Patterns

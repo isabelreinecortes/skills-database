@@ -1,8 +1,6 @@
 ---
 name: remotion-best-practices
-description: Best practices for Remotion - Video creation in React
-author: remotion-dev
-version: "1.0"
+description: "Use when working with best practices for Remotion - Video creation in React."
 metadata:
   tags: remotion, video, react, animation, composition
 ---
@@ -43,3 +41,11 @@ Read individual rule files for detailed explanations and code examples:
 - [rules/transitions.md](rules/transitions.md) - Scene transition patterns for Remotion
 - [rules/trimming.md](rules/trimming.md) - Trimming patterns for Remotion - cut the beginning or end of animations
 - [rules/videos.md](rules/videos.md) - Embedding videos in Remotion - trimming, volume, speed, looping, pitch
+
+## Core Remotion Rules & Pitfalls
+
+| Rule | Do | Avoid (Common Mistakes) |
+| :--- | :--- | :--- |
+| **Deterministic Timing** | Drive all motion from `useCurrentFrame()` and `useVideoConfig()` | CSS transitions, `setTimeout`, or `requestAnimationFrame` (causes flicker on render) |
+| **Asset Loading** | Use `<Img>`, `<Audio>`, `<OffthreadVideo>`, and `staticFile()` | Raw HTML `<img>` or `<video>` tags that render before frames load |
+| **Transitions & Springs** | Use `spring()` and `interpolate(..., { extrapolateRight: 'clamp' })` | Unclamped interpolations that overshoot values past target frames |

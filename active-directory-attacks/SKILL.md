@@ -1,6 +1,6 @@
-﻿---
-name: Active Directory Attacks
-description: "This skill should be used when the user asks to 'attack Active Directory', 'exploit AD', 'Kerberoasting', 'DCSync', 'pass-the-hash', 'BloodHound enumeration', 'Golden Ticket'..."
+---
+name: active-directory-attacks
+description: "Use when performing Active Directory pentesting or red team attacks: BloodHound enumeration, Kerberoasting, AS-REP roasting, DCSync, Pass-the-Hash, Golden Tickets, and AD CS."
 ---
 
 # Active Directory Attacks

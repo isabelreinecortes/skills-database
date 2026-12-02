@@ -1,6 +1,6 @@
 ---
 name: environment-setup-guide
-description: "Guide developers through setting up development environments with proper tools, dependencies, and configurations"
+description: "Use when working with guide developers through setting up development environments with proper tools, dependencies, and configurations."
 ---
 
 # Environment Setup Guide

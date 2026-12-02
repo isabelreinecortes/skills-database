@@ -1,6 +1,6 @@
-﻿---
+---
 name: social-content
-description: "This skill covers content creation, repurposing, and platform-specific strategies."
+description: "Use when working with content creation, repurposing, and platform-specific strategies."
 ---
 
 # Social Content

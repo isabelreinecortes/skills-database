@@ -1,6 +1,6 @@
-﻿---
+---
 name: form-cro
-description: "When the user wants to optimize any form that is NOT signup/registration — including lead capture forms, contact forms, demo request forms, application forms, survey forms, or..."
+description: "Use when optimizing non-signup web forms (lead capture, demo request, contact, checkout, or survey forms) to reduce friction and increase completion rates."
 ---
 
 # Form CRO

@@ -1,4 +1,4 @@
-﻿---
+---
 name: slack-gif-creator
 description: "Knowledge and utilities for creating animated GIFs optimized for Slack. Use when users request animated GIFs for Slack like 'make me a GIF of X doing Y for Slack."
 ---
@@ -251,3 +251,8 @@ Be creative! Combine concepts (bouncing + rotating, pulsing + sliding, etc.) and
 ```bash
 pip install pillow imageio numpy
 ```
+
+## Verification & Common Pitfalls
+
+- **Check file size and dimensions**: Keep Slack emoji GIFs under `128KB` (`128x128px`) and message GIFs compact with optimized color palettes.
+- **Verify loop smoothness**: Inspect the first and last frames so continuous loops do not stutter.

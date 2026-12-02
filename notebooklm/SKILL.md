@@ -1,4 +1,4 @@
-﻿---
+---
 name: notebooklm
 description: "Use this skill to query your Google NotebookLM notebooks directly from Claude Code for source-grounded, citation-backed answers from Gemini."
 ---
@@ -259,7 +259,9 @@ Synthesize and respond to user
 
 **Important directories and files:**
 
-- `scripts/` - All automation scripts (ask_question.py, notebook_manager.py, etc.)
+- `scripts/` - All automation scripts (`ask_question.py`, `notebook_manager.py`, `auth_manager.py`, `run.py`, etc.)
+- `AUTHENTICATION.md` - Detailed Google account login and browser session setup guide
+- `images/` - Reference UI screenshots (`images/example_notebookchat.png`)
 - `data/` - Local storage for authentication and notebook library
 - `references/` - Extended documentation:
   - `api_reference.md` - Detailed API documentation for all scripts

@@ -1,6 +1,6 @@
-﻿---
+---
 name: webapp-testing
-description: "Toolkit for interacting with and testing local web applications using Playwright."
+description: "Use when working with toolkit for interacting with and testing local web applications using Playwright."
 ---
 
 # Web Application Testing

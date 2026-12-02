@@ -1,6 +1,6 @@
 ---
 name: agent-manager-skill
-description: Manage multiple local CLI agents via tmux sessions (start/stop/monitor/assign) with cron-friendly scheduling.
+description: "Use when working with manage multiple local CLI agents via tmux sessions (start/stop/monitor/assign) with cron-friendly scheduling."
 ---
 
 # Agent Manager Skill
@@ -38,3 +38,8 @@ EOF
 
 - Requires `tmux` and `python3`.
 - Agents are configured under an `agents/` directory (see the repo for examples).
+
+## Verification & Common Pitfalls
+
+- **Verify tmux session health** (`tmux has-session -t <name>`) before sending keys so commands never drop silently.
+- **Avoid shared working trees** when running parallel CLI agents—isolate each agent on its own branch or git worktree.

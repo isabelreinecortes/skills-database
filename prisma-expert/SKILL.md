@@ -1,6 +1,6 @@
-﻿---
+---
 name: prisma-expert
-description: "Prisma ORM expert for schema design, migrations, query optimization, relations modeling, and database operations."
+description: "Use when working with prisma ORM expert for schema design, migrations, query optimization, relations modeling, and database operations."
 ---
 
 # Prisma Expert

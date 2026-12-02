@@ -1,4 +1,4 @@
-﻿---
+---
 name: langfuse
 description: "Expert in Langfuse - the open-source LLM observability platform. Covers tracing, prompt management, evaluation, datasets, and integration with LangChain, LlamaIndex, and OpenAI."
 ---

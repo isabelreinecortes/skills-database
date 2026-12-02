@@ -1,4 +1,4 @@
-﻿---
+---
 name: voice-ai-development
 description: "Expert in building voice AI applications - from real-time voice agents to voice-enabled apps. Use when: voice ai, voice agent, speech to text, text to speech, realtime voice."
 ---

@@ -1,6 +1,6 @@
-﻿---
-name: WordPress Penetration Testing
-description: "This skill should be used when the user asks to 'pentest WordPress sites', 'scan WordPress for vulnerabilities', 'enumerate WordPress users, themes, or plugins', 'exploit..."
+---
+name: wordpress-penetration-testing
+description: "Use when auditing WordPress sites for vulnerable plugins/themes, user enumeration, `xmlrpc.php` abuse, WPScan findings, and `wp-config.php` hardening."
 ---
 
 # WordPress Penetration Testing

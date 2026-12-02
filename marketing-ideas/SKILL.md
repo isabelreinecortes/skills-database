@@ -1,4 +1,4 @@
-﻿---
+---
 name: marketing-ideas
 description: "When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product."
 ---

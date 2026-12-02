@@ -1,4 +1,4 @@
-﻿---
+---
 name: skill-developer
 description: "Create and manage AI agent skills following best practices. Use when creating new skills, modifying skill-rules.json, or authoring SKILL.md files."
 ---

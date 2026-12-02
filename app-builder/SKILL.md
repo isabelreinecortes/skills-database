@@ -1,6 +1,6 @@
 ---
 name: app-builder
-description: Main application building orchestrator. Creates full-stack applications from natural language requests. Determines project type, selects tech stack, coordinates agents.
+description: "Use for main application building orchestrator. Creates full-stack applications from natural language requests. Determines project type, selects tech stack, coordinates agents."
 allowed-tools: Read, Write, Edit, Glob, Grep, Bash, Agent
 ---
 
@@ -73,3 +73,9 @@ App Builder Process:
 5. Report progress
 6. Start preview
 ```
+
+## Verification Checklist
+
+- [ ] Tech stack and directory layout confirmed against user requirements before scaffolding
+- [ ] Environment variable template (`.env.example`) matches all runtime config reads
+- [ ] Build, typecheck, and smoke tests pass end-to-end before handoff

@@ -1,4 +1,4 @@
-﻿---
+---
 name: ai-agents-architect
 description: "Expert in designing and building autonomous AI agents. Masters tool use, memory systems, planning strategies, and multi-agent orchestration."
 ---
@@ -67,22 +67,29 @@ Dynamic tool discovery and management
 
 ### ❌ Unlimited Autonomy
 
+**Why bad**: Unbounded loops burn API budgets and can compound destructive side effects.
+**Instead**: Enforce `max_iterations`, token/cost budgets, and human-in-the-loop approval gates for irreversible actions.
+
 ### ❌ Tool Overload
 
+**Why bad**: Too many overlapping tools confuse action selection and inflate every turn's context cost.
+**Instead**: Scope tools per agent role and lazy-load specialized capabilities on demand.
+
 ### ❌ Memory Hoarding
+
+**Why bad**: Appending every raw observation into context causes lost-in-the-middle degradation.
+**Instead**: Summarize completed subtasks and persist only distilled facts to long-term memory.
 
 ## ⚠️ Sharp Edges
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Agent loops without iteration limits | critical | Always set limits: |
-| Vague or incomplete tool descriptions | high | Write complete tool specs: |
-| Tool errors not surfaced to agent | high | Explicit error handling: |
-| Storing everything in agent memory | medium | Selective memory: |
-| Agent has too many tools | medium | Curate tools per task: |
-| Using multiple agents when one would work | medium | Justify multi-agent: |
-| Agent internals not logged or traceable | medium | Implement tracing: |
-| Fragile parsing of agent outputs | medium | Robust output handling: |
+| Agent loops without iteration limits | critical | Enforce hard `maxIterations`, wall-clock timeouts, and token/cost budgets |
+| Vague or incomplete tool descriptions | high | Document exact parameter formats, edge cases, and preconditions in JSON Schema |
+| Tool errors not surfaced to agent | high | Return structured error payloads with recovery hints instead of throwing raw 500s |
+| Storing everything in agent memory | medium | Summarize completed subtasks and persist only high-signal facts |
+| Agent has too many tools | medium | Scope toolsets per role (`< 15` tools) or dynamically route relevant tools |
+| Fragile parsing of agent outputs | medium | Use native structured outputs / strict JSON Schema tool calls instead of regex |
 
 ## Related Skills
 

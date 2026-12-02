@@ -1,4 +1,4 @@
-﻿---
+---
 name: canvas-design
 description: "Create visual art and posters in .png and .pdf formats using design philosophy and typography. Use when designing posters, artwork, or static visual pieces."
 ---

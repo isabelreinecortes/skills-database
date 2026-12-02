@@ -1,4 +1,4 @@
-﻿---
+---
 name: competitor-alternatives
 description: "When the user wants to create competitor comparison or alternative pages for SEO and sales enablement."
 ---

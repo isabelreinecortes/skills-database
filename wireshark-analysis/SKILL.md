@@ -1,6 +1,6 @@
-﻿---
-name: Wireshark Network Traffic Analysis
-description: "This skill should be used when the user asks to 'analyze network traffic with Wireshark', 'capture packets for troubleshooting', 'filter PCAP files', 'follow TCP/UDP streams'..."
+---
+name: wireshark-analysis
+description: "Use when capturing or analyzing PCAP network traffic in Wireshark/tshark—covering display filters, TCP/HTTP/DNS stream inspection, and anomaly hunting."
 ---
 
 # Wireshark Network Traffic Analysis

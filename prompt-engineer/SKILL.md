@@ -1,4 +1,4 @@
-﻿---
+---
 name: prompt-engineer
 description: "Expert in designing effective prompts for LLM-powered applications. Use when: prompt engineering, system prompt, few-shot, chain of thought, prompt design."
 ---
@@ -70,22 +70,27 @@ Request step-by-step reasoning
 
 ### ❌ Vague Instructions
 
+**Why bad**: Adjectives like 'be concise and helpful' leave format, length, and edge-case behavior underspecified.
+**Instead**: Specify exact output schema, word/item limits, decision rules, and concrete examples.
+
 ### ❌ Kitchen Sink Prompt
 
+**Why bad**: Contradictory rules and sprawling instructions dilute attention and reduce instruction-following accuracy.
+**Instead**: Structure prompts into clear XML/Markdown sections and prune rules that don't measurably improve evals.
+
 ### ❌ No Negative Instructions
+
+**Why bad**: Stating only happy-path goals leaves models guessing when data is missing or out of scope.
+**Instead**: Explicitly state refusal/fallback behavior (e.g., 'If the answer is not in the context, reply `INSUFFICIENT_DATA`').
 
 ## ⚠️ Sharp Edges
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Using imprecise language in prompts | high | Be explicit: |
-| Expecting specific format without specifying it | high | Specify format explicitly: |
-| Only saying what to do, not what to avoid | medium | Include explicit don'ts: |
-| Changing prompts without measuring impact | medium | Systematic evaluation: |
-| Including irrelevant context 'just in case' | medium | Curate context: |
-| Biased or unrepresentative examples | medium | Diverse examples: |
-| Using default temperature for all tasks | medium | Task-appropriate temperature: |
-| Not considering prompt injection in user input | high | Defend against injection: |
+| Ambiguous formatting instructions | high | Enforce strict JSON Schema / structured tool outputs and provide 2–3 canonical examples |
+| Prompt injection via untrusted user/document text | high | Wrap untrusted data in XML tags (`<untrusted_input>`) and enforce permissions outside the LLM |
+| Unmeasured prompt edits causing regressions | medium | Run automated eval suites before/after every prompt revision |
+| Default high temperature on extraction/classification | medium | Use `temperature: 0` for deterministic extraction, routing, and classification tasks |
 
 ## Related Skills
 

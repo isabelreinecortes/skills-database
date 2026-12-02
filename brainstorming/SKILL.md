@@ -1,4 +1,4 @@
-﻿---
+---
 name: brainstorming
 description: "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior."
 ---
@@ -52,3 +52,12 @@ Start by understanding the current project context, then ask questions one at a 
 - **Explore alternatives** - Always propose 2-3 approaches before settling
 - **Incremental validation** - Present design in sections, validate each
 - **Be flexible** - Go back and clarify when something doesn't make sense
+
+## Phase & Verification Checklist
+
+| Phase | Required Action | Common Mistake to Avoid |
+| :--- | :--- | :--- |
+| **1. Context** | Inspect repo files, docs, and recent commits first | Asking questions already answered in the codebase |
+| **2. Discovery** | Ask **one** focused question per turn | Dumping 5+ open-ended questions in one message |
+| **3. Options** | Present 2–3 distinct approaches with trade-offs + recommendation | Jumping straight to code on the first idea |
+| **4. Design** | Share 200–300 word sections and confirm each | Writing a 2,000-word spec before checking alignment |

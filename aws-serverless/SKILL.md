@@ -1,4 +1,4 @@
-﻿---
+---
 name: aws-serverless
 description: "Specialized skill for building production-ready serverless applications on AWS."
 ---
@@ -13,7 +13,6 @@ Proper Lambda function structure with error handling
 
 **When to use**: ['Any Lambda function implementation', 'API handlers, event processors, scheduled tasks']
 
-```python
 ```javascript
 // Node.js Lambda Handler
 // handler.js
@@ -94,7 +93,16 @@ table = dynamodb.Table(os.environ['TABLE_NAME'])
 
 def handler(event, context):
     try:
-        # Parse i
+        body = json.loads(event["body"]) if isinstance(event.get("body"), str) else event.get("body", {})
+        resp = table.get_item(Key={"id": body["id"]})
+        return {
+            "statusCode": 200,
+            "headers": {"Content-Type": "application/json"},
+            "body": json.dumps(resp.get("Item", {})),
+        }
+    except ClientError as exc:
+        logger.exception("DynamoDB error")
+        return {"statusCode": 500, "body": json.dumps({"error": str(exc)})}
 ```
 
 ### API Gateway Integration Pattern
@@ -103,7 +111,6 @@ REST API and HTTP API integration with Lambda
 
 **When to use**: ['Building REST APIs backed by Lambda', 'Need HTTP endpoints for functions']
 
-```javascript
 ```yaml
 # template.yaml (SAM)
 AWSTemplateFormatVersion: '2010-09-09'
@@ -196,7 +203,12 @@ exports.handler = async (event) => {
     };
   }
 
-  const item =
+  const item = await getItem(id);
+  if (!item) {
+    return { statusCode: 404, body: JSON.stringify({ error: 'Item not found' }) };
+  }
+  return { statusCode: 200, body: JSON.stringify(item) };
+};
 ```
 
 ### Event-Driven SQS Pattern
@@ -205,7 +217,6 @@ Lambda triggered by SQS for reliable async processing
 
 **When to use**: ['Decoupled, asynchronous processing', 'Need retry logic and DLQ', 'Processing messages in batches']
 
-```python
 ```yaml
 # template.yaml
 Resources:
@@ -287,7 +298,7 @@ def handler(event, context):
                 'itemIdentifier': record['messageId']
             })
 
-    return {'batchItemFailures': batch_ite
+    return {'batchItemFailures': batch_item_failures}
 ```
 
 ## Anti-Patterns
@@ -313,10 +324,7 @@ Blocking DNS lookups or connections worsen cold starts.
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Issue | high | ## Measure your INIT phase |
-| Issue | high | ## Set appropriate timeout |
-| Issue | high | ## Increase memory allocation |
-| Issue | medium | ## Verify VPC configuration |
-| Issue | medium | ## Tell Lambda not to wait for event loop |
-| Issue | medium | ## For large file uploads |
-| Issue | high | ## Use different buckets/prefixes |
+| Cold start latency spikes on VPC/heavy Lambdas | high | Initialize SDK clients outside the handler, tree-shake bundles, and right-size memory |
+| SQS VisibilityTimeout shorter than Lambda Timeout | high | Set Queue `VisibilityTimeout >= 6x` Lambda function timeout and enable `ReportBatchItemFailures` |
+| Recursive S3/SNS trigger loops | critical | Separate input and output buckets/prefixes so Lambda writes never re-trigger the same function |
+| Exhausting RDS connections from Lambda | high | Use RDS Proxy or HTTP-based serverless drivers with connection pooling |

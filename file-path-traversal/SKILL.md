@@ -1,6 +1,6 @@
-﻿---
-name: File Path Traversal Testing
-description: "This skill should be used when the user asks to 'test for directory traversal', 'exploit path traversal vulnerabilities', 'read arbitrary files through web applications', 'find..."
+---
+name: file-path-traversal
+description: "Use when testing web applications for directory/path traversal (`../`), local file inclusion (LFI), filter bypasses, and arbitrary file read vulnerabilities."
 ---
 
 # File Path Traversal Testing

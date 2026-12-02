@@ -1,4 +1,4 @@
-﻿---
+---
 name: seo-audit
 description: "When the user wants to audit, review, or diagnose SEO issues on their site."
 ---

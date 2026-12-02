@@ -1,6 +1,6 @@
-﻿---
+---
 name: skill-creator
-description: "This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge, workflows, or tool..."
+description: "Use when creating or updating an AI agent skill (`SKILL.md`, `scripts/`, `references/`, `assets/`) with concise progressive disclosure and validation."
 ---
 
 # Skill Creator

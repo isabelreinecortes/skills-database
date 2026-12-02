@@ -1,6 +1,6 @@
-﻿---
+---
 name: doc-coauthoring
-description: "Guide users through a structured workflow for co-authoring documentation."
+description: "Use when working with guide users through a structured workflow for co-authoring documentation."
 ---
 
 # Doc Co-Authoring Workflow

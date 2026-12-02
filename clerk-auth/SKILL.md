@@ -1,6 +1,6 @@
-﻿---
+---
 name: clerk-auth
-description: "Expert patterns for Clerk auth implementation, middleware, organizations, webhooks, and user sync Use when: adding authentication, clerk auth, user authentication, sign in..."
+description: "Use when integrating Clerk authentication in Next.js or React—covering clerkMiddleware, protected routes, organizations, Svix webhooks, and user synchronization."
 ---
 
 # Clerk Authentication
@@ -45,11 +45,7 @@ Key functions:
 
 | Issue | Severity | Solution |
 |-------|----------|----------|
-| Issue | critical | See docs |
-| Issue | high | See docs |
-| Issue | high | See docs |
-| Issue | high | See docs |
-| Issue | medium | See docs |
-| Issue | medium | See docs |
-| Issue | medium | See docs |
-| Issue | medium | See docs |
+| Missing `clerkMiddleware` on API routes | critical | Match both app pages and `/(api|trpc)(.*)` in `middleware.ts` config |
+| Unverified Clerk webhook payloads | critical | Verify `svix-id`, `svix-timestamp`, and `svix-signature` headers with `svix` |
+| Trusting client-passed `userId` | high | Always read `const { userId, orgId } = await auth()` on the server |
+| Out-of-sync local user table | medium | Upsert `user.created` / `user.updated` / `user.deleted` idempotently via webhooks |

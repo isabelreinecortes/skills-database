@@ -1,6 +1,6 @@
-﻿---
+---
 name: web-design-guidelines
-description: "Review UI code for Web Interface Guidelines compliance. Use when asked to 'review my UI', 'check accessibility', 'audit design', 'review UX', or 'check my site against best..."
+description: "Use when auditing frontend UI code for accessibility, keyboard focus, typography, responsive layout, motion, and Web Interface Guidelines compliance."
 ---
 
 # Web Interface Guidelines
@@ -33,3 +33,8 @@ When a user provides a file or pattern argument:
 4. Output findings using the format specified in the guidelines
 
 If no files specified, ask the user which files to review.
+
+## Audit Verification Rules
+
+- **Cite exact file and line numbers** for every accessibility, focus-ring, contrast, or layout shift violation reported.
+- **Prioritize user-blocking defects first**: Keyboard traps, missing form labels, and broken mobile viewports take precedence over cosmetic polish.

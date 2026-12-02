@@ -1,6 +1,6 @@
 ---
 name: behavioral-modes
-description: AI operational modes (brainstorm, implement, debug, review, teach, ship, orchestrate). Use to adapt behavior based on task type.
+description: "Use when working with aI operational modes (brainstorm, implement, debug, review, teach, ship, orchestrate). Use to adapt behavior based on task type."
 allowed-tools: Read, Glob, Grep
 ---
 
@@ -227,6 +227,12 @@ Behavior for creating and loading "Mental Model" summaries to preserve context b
 ---
 
 ## Combining Modes
+
+Chain modes sequentially across complex tasks rather than mixing conflicting mindsets at once:
+
+- **Feature Delivery**: `BRAINSTORM` (explore options) → `IMPLEMENT` (build clean solution) → `REVIEW` (audit quality & security) → `SHIP` (verify & deploy)
+- **Incident / Bug Resolution**: `DEBUG` (isolate root cause) → `IMPLEMENT` (write regression test + minimal fix) → `REVIEW` (check blast radius)
+- **Large System Refactor**: `ORCHESTRATE` (decompose across subagents) → `IMPLEMENT` → `REVIEW`
 
 ---
 

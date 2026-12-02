@@ -1,6 +1,6 @@
-﻿---
-name: SQL Injection Testing
-description: "This skill should be used when the user asks to 'test for SQL injection vulnerabilities', 'perform SQLi attacks', 'bypass authentication using SQL injection', 'extract database..."
+---
+name: sql-injection-testing
+description: "Use when testing web apps and APIs for SQL injection (in-band, UNION, error-based, boolean/time-based blind) and remediating parameterized queries."
 ---
 
 # SQL Injection Testing

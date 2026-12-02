@@ -1,6 +1,6 @@
 ---
 name: plan-writing
-description: Structured task planning with clear breakdowns, dependencies, and verification criteria. Use when implementing features, refactoring, or any multi-step work.
+description: "Structured task planning with clear breakdowns, dependencies, and verification criteria. Use when implementing features, refactoring, or any multi-step work."
 allowed-tools: Read, Glob, Grep
 ---
 
@@ -110,7 +110,7 @@ This skill provides a framework for breaking down work into clear, actionable ta
 
 ## Plan Structure (Flexible, Not Fixed!)
 
-```
+```markdown
 # [Task Name]
 
 ## Goal
@@ -123,14 +123,13 @@ One sentence: What are we building/fixing?
 
 ## Done When
 - [ ] [Main success criteria]
-```
-
-> **That's it.** No phases, no sub-sections unless truly needed.
-> Keep it minimal. Add complexity only when required.
 
 ## Notes
 [Any important considerations]
 ```
+
+> **That's it.** No phases, no sub-sections unless truly needed.
+> Keep it minimal. Add complexity only when required.
 
 ---
 

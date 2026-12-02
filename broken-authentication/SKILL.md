@@ -1,6 +1,6 @@
-﻿---
-name: Broken Authentication Testing
-description: "This skill should be used when the user asks to 'test for broken authentication vulnerabilities', 'assess session management security', 'perform credential stuffing tests'..."
+---
+name: broken-authentication
+description: "Use when testing web authentication and session security: credential stuffing, brute-force lockouts, password reset flaws, JWT weaknesses, and MFA bypasses."
 ---
 
 # Broken Authentication Testing
@@ -87,15 +87,14 @@ Test for username enumeration vulnerabilities:
 # Compare responses for valid vs invalid usernames
 # Invalid: "Invalid username" vs Valid: "Invalid password"
 # Check timing differences, response codes, registration messages
-```
 
 # Password reset
-"Email sent if account exists" (secure)
-"No account with that email" (leaks info)
+# "Email sent if account exists" (secure)
+# "No account with that email" (leaks info)
 
 # API responses
-{"error": "user_not_found"}
-{"error": "invalid_password"}
+# {"error": "user_not_found"}
+# {"error": "invalid_password"}
 ```
 
 ### Phase 4: Brute Force Testing

@@ -1,6 +1,6 @@
-﻿---
-name: Linux Production Shell Scripts
-description: "This skill should be used when the user asks to 'create bash scripts', 'automate Linux tasks', 'monitor system resources', 'backup files', 'manage users', or 'write production..."
+---
+name: linux-shell-scripting
+description: "Use when writing production-grade Bash/POSIX shell scripts for Linux automation, backups, system monitoring, user management, and cron jobs."
 ---
 
 # Linux Production Shell Scripts

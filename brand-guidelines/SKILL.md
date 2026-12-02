@@ -1,6 +1,6 @@
-﻿---
+---
 name: brand-guidelines
-description: "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel."
+description: "Use when working with applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel."
 ---
 
 # Anthropic Brand Styling
@@ -70,3 +70,16 @@ To access Anthropic's official brand identity and style resources, use this skil
 - Uses RGB color values for precise brand matching
 - Applied via python-pptx's RGBColor class
 - Maintains color fidelity across different systems
+
+## Quick Token Reference & Guardrails
+
+| Token Role | Hex Value | Usage Rule |
+| :--- | :---: | :--- |
+| Primary Dark | `#141413` | Primary body text on light surfaces; dark slide backgrounds |
+| Primary Light | `#faf9f5` | Default page/slide background; text on dark surfaces |
+| Mid / Light Gray | `#b0aea5` / `#e8e6dc` | Borders, captions, subtle card fills |
+| Accents (Orange / Blue / Green) | `#d97757` / `#6a9bcc` / `#788c5d` | Callouts, charts, and non-text shapes |
+
+**Common Mistakes to Avoid:**
+- Never place low-contrast `#b0aea5` text on `#e8e6dc` backgrounds; verify WCAG AA contrast.
+- Always configure Arial (headings) and Georgia (body) fallbacks when Poppins/Lora are not embedded.

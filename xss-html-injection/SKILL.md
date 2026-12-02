@@ -1,6 +1,6 @@
-﻿---
-name: Cross-Site Scripting and HTML Injection Testing
-description: "This skill should be used when the user asks to 'test for XSS vulnerabilities', 'perform cross-site scripting attacks', 'identify HTML injection flaws', 'exploit client-side..."
+---
+name: xss-html-injection
+description: "Use when testing web apps for reflected, stored, or DOM-based Cross-Site Scripting (XSS), CSP weaknesses, context-aware encoding gaps, and HTML injection."
 ---
 
 # Cross-Site Scripting and HTML Injection Testing
